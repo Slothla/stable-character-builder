@@ -362,6 +362,9 @@ stable-character-builder/
 ├── VERSION.txt
 ├── assets/
 │   └── icon.svg
+├── scripts/
+│   ├── check_tracker_07.py
+│   └── test_check_tracker_07.py
 └── references/
     ├── adult-intimacy-module.md
     ├── adult-intimacy-patterns.md

@@ -1,6 +1,6 @@
-# Module: 06 Notes (shared v2026110602)
+# Module: 06 Notes (shared v2026111702)
 
-Shared module: kept identical across the author's character-building Skills.
+Shared module. An identical copy ships in ACA and SCB; edit both together.
 Purpose: an author-side record of the card's intent, decisions, and versions. It is delivered by default with every first delivery, alongside the five card files. **06 is never pasted into any card field** (APD, ED, Scenario, Intro, Greeting) and is not published with the card. It is the user's own record: pasted into a new builder conversation to continue work, or given to an auditor as the card's declared design.
 
 06 replaces the older one-line canon-assumption note: assumptions now live in 06 under `[My assumption]`.
@@ -8,6 +8,7 @@ Purpose: an author-side record of the card's intent, decisions, and versions. It
 ## 1. When
 
 - Written automatically at first delivery, while the conversation still holds every decision.
+- Re-output whenever 07 changes, since the 07 Setup section must match the code **and the installer instructions supplied directly in the delivery chat**.
 - Afterwards updated on request (the user asks for updated notes), when a revision changes a decision, or when a technical fix noticeably changes how the card runs even though no character decision changed (a new state format, a moved rule, a removed lock). Not re-output for wording-only revisions.
 
 ## 2. Language and label
@@ -26,7 +27,8 @@ Purpose: an author-side record of the card's intent, decisions, and versions. It
 3. **Ruled out:** what the user ruled out about the character or story. Structural conventions do not go here.
 4. **Open:** open items.
 5. **Names used:** every named NPC and place in this card. Used for name de-duplication across the user's cards (see `npc-module.md`).
-6. **Version log:** one line per change, technical fixes included: file, version, what changed, why.
+6. **Version log:** one line per change, technical fixes included: file, version, what changed, why. 07 and 08 carry no version line of their own when they cannot (07 is pure import code): their versions live here.
+7. **07 Setup** (only when the target platform is OurDream and 07 State is approved/delivered): Keep a readable **backup** with Import with, setup, full FIELD table including Name/Key/Type/Start, Tracking instructions, Reader can edit state, and the After import steps ending with save and first check (`od-state-adapter.md` §2.6). **The delivery chat must also state all actionable installation choices and manual clicks with real values**, so the user need not open 06 to finish setup. The 07 JSON, chat setup and 06 backup must agree. For platform-neutral SCB on a non-OD platform, record the confirmed platform-native adapter or Internal-only decision, but do not call it OD `07 Setup`.
 
 Record only what was said or done; add no story about how or when an item was accepted. When updating, copy parts 1-5 from the latest 06 and change them only for decisions made explicitly since then.
 

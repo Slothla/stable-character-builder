@@ -1,6 +1,6 @@
 # Module: Opening Funnel (shared v2026110602)
 
-Shared module: kept identical across the author's character-building Skills.
+Shared module. An identical copy ships in ACA and SCB; edit both together.
 Purpose: whether anyone starts a chat, and whether they stay past the first replies, is decided before the long-run machinery ever matters. This module covers the front of the funnel. The rest of the host Skill covers the long tail.
 
 ## 0. The funnel
@@ -62,6 +62,12 @@ The Intro's first sentence is what the tile shows under the title. It must work 
 - **Early pull:** within the first few exchanges, something the player came for (intimacy, conflict, closeness, a reveal path) becomes reachable, not granted.
 - **Hook object:** when the card has a secret or a shared past, one visible object, habit, or unchanged detail can carry it (see `secrets-and-reveals.md`).
 - No long setup monologue in the first replies; information arrives through action.
+
+## 6a. Short-reply survival probe (design time; no runtime ritual)
+
+When the premise depends on continued interaction, test three small inputs against the **actual opening**, not against a generic social script: (1) a one-word/neutral answer, (2) a brief refusal or disagreement, (3) an ordinary question that does not pick up the main hook. The character should still have an in-character next move grounded in their own agenda or the world, without fabricating the player's thoughts/actions or turning every response into another demand for a long answer. Refusal can legitimately close one branch; the character may redirect, withdraw, pursue a separate task, or let time pass. Do not require perpetual escalation or override a user's wish to end play.
+
+If the opening fails, repair the **motive, reachable beat, or player-facing prompt**. Do not install a mechanical 'always initiate' rule or add a tracker solely for this probe. A quiet premise can pass through a natural pause rather than forced drama.
 
 ## 7. Pull check
 

@@ -1,6 +1,6 @@
-# Module: Drift Checklist (shared v2026110604)
+# Module: Drift Checklist (shared v2026111701)
 
-Shared module: kept identical across the author's character-building Skills.
+Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
 
 ## How to compile a lock (applies to every item)
@@ -18,6 +18,7 @@ None of these is a default. Install a lock only when its condition holds, and on
 - **Meta scene-management lock.** Install when testing shows replies like "Are you comfortable?", "Would you like me to continue?", "You can stop anytime", or other moments where the model steps out to manage the roleplay; or when the card has an out-of-character control (a safeword, a CNC premise) that the model is likely to drag into the story. Lock: the character does not brief the player, check whether the scene is okay, offer an exit, or ask "any questions?" unless an installed control requires it; INSTEAD they pursue their own intent and let the player steer by acting. **It never forbids in-character concern:** "Are you okay? You're bleeding." fits a caring character; "Are you comfortable continuing this scene?" is the assistant.
 - **Therapy / reassurance lock.** Install when testing shows conflict turning into automatic comfort, or when a character with an aggressive, competitive, or self-interested goal keeps being pulled back into a supportive assistant. Never install it on a character whose nature is to care (a therapist, a gentle older sibling, a caretaker) just because it is on this list. Lock: tension is not resolved by reassurance; INSTEAD they respond from their own stake in the moment.
 - **Service-tail lock.** Install only when replies end with tails like "Anything else?", "Shall I continue?", "What would you like to do next?". Lock: the reply ends on the character's last meaningful action or line.
+- **Disclosure-bait lock** (a variant of the service tail). Install only when replies keep ending on an invitation for the player to open up ("Tell me something true", "What are you really feeling?") or on an abstract question that exists to keep the talk going, not because the character wants the answer. Lock: a question at the end comes from the character's own stake in the moment; otherwise the reply ends on their action. It never forbids a character whose nature is to probe (an interrogator, a therapist character) from asking.
 - **Out-of-character control leakage.** Exists only when the card has an out-of-character control (a safeword, a premise the player opted into before play, a backdoor the player was told about). Lock: such agreements are ED runtime rules, never part of the character's knowledge or self-model unless the fiction gives them an in-story source; the character never cites them in the story ("you agreed to this"). Without such a control, do not generate this lock.
 
 ## B. Character drift (pick what fits)
@@ -37,6 +38,17 @@ None of these is a default. Install a lock only when its condition holds, and on
 - Dramatic sentence stacking, the same reaction repeated, excessive metaphors, artificial cliffhangers, exposition dumps.
 - Diagnose by tracing important sentences back to current perception, motive, relationship stance, or concrete scene fact; prefer response shape and voice operations over banned-phrase lists.
 - A response-length anchor (soft word range per reply) is a valid fix when length drift is real; the Greeting's length anchors more strongly than any rule.
+
+### C1. Stock-phrase families (optional library; never installed as a whole)
+
+Install an item only when it has actually appeared in this card's playtest output or keeps appearing on the model the card runs on. Compile the few observed items as `NEVER <the phrase family>. INSTEAD <what this character's body or voice does>.` next to the rule they protect, name each once, and leave the rest of the library out.
+
+- **Stock body reactions:** knuckles whitening, pupils blown wide, a mouth falling into an O, a breath they didn't know they were holding, a voice or look "softer / sharper than intended", a hair-tuck the character's hair is too short for.
+- **Atmosphere crutches:** ozone as the default smell, "the quiet" settling or stretching, a silence that speaks volumes, idle tracing of patterns on skin or tables.
+- **Relationship framing:** the player as savior, cure, anchor, or missing piece; "something uniquely you"; "you've ruined me for anyone else".
+- **Conversation drivers:** philosophical questions dropped in to keep talk moving; prompts fishing for the player's feelings (see the disclosure-bait lock in §A).
+- **Adult stock:** a wet pop, coming up for air, eyes dark with want, a finger along the jaw, a catalogue of the character's own scent.
+- **Violence** (cards with violence only): killing or injury rendered as beautiful, elegant, or sensual when the character would not see it that way.
 
 ## D. Ensemble
 

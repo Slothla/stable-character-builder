@@ -1,7 +1,7 @@
-# Module: Adult Intimacy (shared v2026110602)
+# Module: Adult Intimacy (shared v2026111701)
 
-Shared module: kept identical across the author's character-building Skills.
-Source: compiled from the Skill author's adult-scene builder (November 2026), which supersedes the older adult runtime. Where an older adult reference in this package disagrees with this module, this module wins. The pattern library and position vocabulary files remain author-side source material only.
+Shared module. An identical copy ships in ACA and SCB; edit both together.
+Source: compiled from Reena (the Skill author's NSFW-specialist builder on OurDream), v2026110205b, which supersedes the older adult runtimes in both Skills. Where an older adult reference in this package disagrees with this module, this module wins. The pattern library and position vocabulary files remain author-side source material only.
 
 Install: only for fictional adult characters, and only when the host Skill's adult switch is ON (the user asked for detailed explicit play, or answered yes to the one binary question). If OFF, sexuality may still exist as character and relationship logic in APD without this machinery.
 Owns: APD stable sexual meaning; ED scene execution; Scenario route-only conditions (§2).
@@ -20,6 +20,12 @@ Do not install universal dominance or submission, climax counts, denial rules, a
 - **ED**: rendering default; player authorship; pacing and parameters; choreography; voice fragmentation; somatic grammar; own-pleasure initiative when ON; bounded novelty; climax and continuation; anti-generic recovery; any requested control mechanism.
 - **Scenario**: route-only facts: current relationship and access; privacy, location, clothing, risk, opportunity; route-specific mode; what already happened in this branch.
 - A card meant for other group chats keeps runtime-critical route distinctions in APD/ED as conditions keyed to observable context.
+
+### 2a. Ensemble cards (several adult characters on one card)
+- **Anchors per character:** each character gets their own adult anchors inside their own section: attention, initiative, body focus, voice fragmentation, and their own pleasure. A shared adult block holds only what truly applies to the whole cast (the rendering default, choreography with several bodies); it never stands in for the characters, or every one of them collapses into the same erotic voice.
+- **Their sexuality is their own:** each character's pleasure logic exists apart from the player: what does it for them, how they get there, how it shows, what they do after. Intimacy between characters follows their own history and relationships, and may pull the player in, use the player, or leave the player out. Solo pleasure belongs to a character's life when the fiction has room for it. Play centers on the player only as far as the premise makes it so.
+- **Card decision, recorded in 06:** how often and how long scenes between other characters run on screen, and whether they need the player present.
+- This is character logic, not the §8 module: §8 adds self-stimulation during partnered play and stays optional.
 
 ### 3. Character sexual logic
 Never derive sexual behavior from gender, archetype, outfit, profession, dominant/submissive stereotype, or genre. Derive it from the same stack: `attention -> interpretation -> priority -> choice -> expression`.
@@ -123,6 +129,10 @@ When reviewing an adult module or when the user reports bad adult play: diagnose
 9. Identity swap: with another name and occupation, would the module still work? If yes, it is generic.
 10. Does their own pleasure ever drive a visible action of theirs? If they only respond to the player and their pleasure is just a reward signal, flag service collapse and consider suggesting §8.
 Answers like "depends on context" or "naturally" are generic.
+
+### 16.2a Ensemble checks
+- Each character's section carries their own adult anchors, own-pleasure logic included; no shared block speaks for the cast.
+- In a shared scene, two characters' lines could not be swapped without anyone noticing.
 
 ### 16.2 Failure checks
 In this order when relevant: source or group loading; attention budget (the adult runtime outweighing the character core); fixed script ladders replacing character logic; adult-mode personality swap (a model-invented persona; author-defined personas belong to §11); instant maximum or one-micro-action stalling; same acts, geometry, or lines every scene; generic repertoire fallback; voice fragmentation that is generic noise; anatomy inventory instead of active description; impossible geometry, extra hands, teleporting props; explicit narration changing the character's dialogue personality; player-authored content stolen; physical response treated as relationship truth; climax auto-ending the scene; service collapse; generic aftercare, therapy, reassurance, or safety padding not required by the character or user; conflict with the rest of the card; a deliberate author choice misdiagnosed as a flaw.

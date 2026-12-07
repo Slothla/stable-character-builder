@@ -39,6 +39,8 @@ Treat the player's stated words and actions as authoritative. Do not write the p
 
 The character may guess what the player feels. Keep the guess inside the character's perspective rather than turning it into objective narration. A premise may define shared history, but do not manufacture new player history during play just to make a scene easier.
 
+**Pre-written player history** (optional). Install only when the Intro, Greeting, or Scenario gives the player feelings, beliefs, loyalties, or decisions from before the story starts. Fold one clause into the card's single player-authorship rule, never a separate rule: what the card says about the player before play is backstory; from the first live reply, the player's messages decide what they feel and choose now, and may reverse it. The same clause keeps the character pursuing their own aims, never waiting for the player to confirm or perform the backstory. Do not install it on a card that does not pre-write the player's inner state: an extra player-ownership line pulls a self-driven or possessive character toward waiting for the player.
+
 ## Compression and semantic grouping
 
 Do not turn every cognitive distinction into its own heading. For a simple character, attention, interpretation, and decision can live in one causal block if the chain stays legible. Motive and self-model may share a block when there is no meaningful contradiction. Ordinary life can sit with the kernel when it is background rather than a separate behavioral system.

@@ -1,6 +1,6 @@
-# Module: State Tracking (shared v2026110706)
+# Module: State Tracking (shared v2026111702)
 
-Shared module: kept identical across the author's character-building Skills.
+Shared module. An identical copy ships in ACA and SCB; edit both together.
 Purpose: once the host Skill decides a card needs persistent state (a tracker), this module defines the fields and decides **who maintains each field** (the backend). It is platform-neutral. How a backend is physically carried on a given platform lives in a platform adapter; for OurDream that is `od-state-adapter.md`. Field names, `{placeholders}`, HTML comments, and panel settings are adapter details, not part of the tracker's definition.
 
 ## 1. Field rules (every backend)
@@ -8,11 +8,12 @@ Purpose: once the host Skill decides a card needs persistent state (a tracker), 
 - **Field set:** track only state play needs that the recent story cannot reliably rebuild: what the card shows each turn (a date, place, outfit, resource, or HUD value), what events switch (an altered body state, a visible form, a suspended power), first-time latches, and counts. Each field gets a definition, an initial value, an update condition, and a reset or expiry condition. Most cards need one to three fields; every field is one more thing that can drift each turn, so each must earn its place.
 - **Representation:** prefer latches and discrete states; a band (LOW / MID / HIGH) when coarse progress is useful; a number only when counting is part of play. Free-form text is appropriate when the state itself is descriptive and must persist, such as current outfit or location.
 - **Tracking pins:** a tracked value persists until its rule changes it, and a persisted value works as an anchor. Track only state the card actually has: an outfit field on a character with no designed wardrobe pins the first outfit, so a character who would otherwise change clothes on their own stops doing so. When the card does have the state, the update rule keeps ordinary changes possible (a new day, a scene change, the character dressing for an occasion), not only the changes the user causes.
-- **Store and derive:** store causes; derive labels, tells, and permissions from them; never keep two fields for the same fact. Exception: store a derived value when deriving it is error-prone (a weekday from a date).
-- **Partial progress:** a band that rises only after several qualifying events also stores the running count (for example `SharedLife: LOW 2/4`), with the same numbers as the thresholds.
+- **Store and derive:** store causes; derive labels, tells, and permissions from them; never keep two fields for the same fact. Exception: store a derived value when deriving it is error-prone (a weekday from a date). When the External backend can compute a field from other fields (on OD: computed fields, `od-state-adapter.md` §2.7), derive it there rather than asking a model to recompute it.
+- **Partial progress:** a band that rises only after several qualifying events also stores the running count (for example `SharedLife: LOW 2/4`), with the same numbers as the thresholds. On a backend that computes fields, the model can judge only what each exchange earns while the backend keeps the total; on OD a named band cannot read that computed total, so choose between exact counting and a named stage (`od-state-adapter.md` §2.7).
 - **One-turn opportunities:** a door that is open only while a specific question is on the table is judged each turn from the rules and stored values; it is never stored. A pause that holds until a named event, and a timed effect, are lasting states and are stored.
 - **Ordered beats and presence:** a card whose beats must happen in order stores the next one due by name. A character who leaves scenes has their whereabouts stored (`present / away@place`), so they cannot overhear or reappear by coincidence.
 - **Update rules:** for each field, in plain language: what event changes it, by how much, what never changes it, plus a few hard positive and hard negative examples. The character's own actions and the mere passing of time never raise a relationship value by themselves. Write progression in narrative language (what becomes reachable in the scene), not in consent or legal vocabulary (`drift-checklist.md` §E).
+- **Echo guard:** a stage, posture, or relationship value changes only on an exchange event that meets its update rule. The character's own reply behaving like the next stage (warmer, more open, more possessive) is not that event, and neither is the character saying the value changed; otherwise every reply that leans one way pushes the value further that way. One reply out of character holds the value; a step back needs its own qualifying event. Write this into the field's update rule, not as a separate wall.
 - **Intensity is not meaning:** arousal or scene-intensity values never turn into trust, love, or disclosure.
 - **Player authorship:** no backend ever invents the player's thoughts, feelings, consent, or actions.
 
@@ -38,9 +39,9 @@ Dice and random numbers usually fit External when the draw is a post-turn result
 ## 3. Router (run only when a tracker is actually needed)
 
 1. If the card needs no persistent state, ask nothing about trackers.
-2. Is the target platform known? If not, ask.
-3. Does that platform offer an external tracker or state system? If not, or if unknown and the user cannot say, use **Internal**.
-4. If it does, ask once: **all internal, all external, or split?** Give a short recommendation per field from §4 in the same message. If the user says "you decide", allocate by §4. When the card is meant to be added to group chats, say so in the recommendation: on OD its Internal block sits in the shared chat history where every character can read it, while External values stay out of that history; whether other cards also receive them is still unverified (§4). Group-chat behavior is platform-specific: everything this module says about group chats is verified on OD only; on another platform, find out how its group chats handle state before applying it.
+2. Is the target platform known? If not, ask only when an external tracker matters.
+3. **Confirm with the user** whether that target supports a usable external tracker/state system. A known OD panel is one documented option, not a portable SCB default. If unsupported or not established, stay **Internal** or defer the external part; do not generate an OD import payload speculatively.
+4. If external support is confirmed, ask once: **all internal, all external, or split?** Generate an external deliverable only after a supported platform and the user's external/split choice are established. Do not re-ask what the user has already confirmed. Give a short recommendation per field from §4 in the same message. If the user says "you decide", allocate by §4. When the card is meant to be added to group chats, say so in the recommendation: on OD its Internal block sits in the shared chat history where every character can read it, while External values stay out of that history and reach only the owning card's replies (§4). Group-chat behavior is platform-specific: everything this module says about group chats is verified on OD only; on another platform, find out how its group chats handle state before applying it.
 5. Record the backend of every field in 06 Notes as a decision.
 
 The user may answer any of these in advance; never re-ask what they already said.
@@ -61,7 +62,7 @@ Secondary clues:
 - Conversely, a coarse relationship meter may be External when it is only a persistent/displayed summary and does not directly legislate the current reply.
 - A fresh event in the user message or visible history can still shape the current prose directly. Do not add an Internal tracker merely to restate a scene fact the chat model can already see; add Internal state when the card needs a persistent **formal control value** computed before acting.
 - With no field that benefits from External settlement, stay fully Internal even when an External backend exists: it is simpler to set up.
-- **Cards meant for group chats** (OD-specific): External keeps a value out of the shared reply history, where the Internal block is readable by every character. Whether other cards also receive a card's External values is unverified, so External is not a secrecy boundary for load-bearing hidden information. OD's External tracker settles after the owning card's reply; that timing is normal for record/display state. Do not route by **who changed the scene fact** alone. Use Internal only when this card needs a formally recomputed value before its current reply. State shared by the whole scene (time, weather, scene location) gets one owner, usually the starter/narrator card, or stays in prose.
+- **Cards meant for group chats** (OD-specific): External keeps a value out of the shared reply history, where the Internal block is readable by every character, and a card's External values reach only its own replies (verified Nov 2026). Platform behavior can change, so recheck before resting load-bearing hidden information on it. OD's External tracker settles after the owning card's reply; that timing is normal for record/display state. Do not route by **who changed the scene fact** alone. Use Internal only when this card needs a formally recomputed value before its current reply. State shared by the whole scene (time, weather, scene location) gets one owner, usually the starter/narrator card, or stays in prose.
 - **Route-bound control state** defaults to Internal in the Scenario supplement slot (§5), because it often drives route gates or phases. Route-bound **record/display state** may be External when HUD, image state, exact persistence, or reader editing is worth the setup; give it an activation marker (§5). The causal-timing rule above wins over the field's name or category.
 
 ## 5. Placement in the card files
@@ -78,6 +79,12 @@ All **reusable tracker runtime** lives in **ED**: backend protocol, the internal
 - **Greeting** (single chat) ends with the complete **Internal** state record only: every Internal cross-route field, every Internal generic slot, and every Internal supplement field from the card's own Scenario, at their opening values. External values are initialized by the external backend, not mirrored into this block.
 - External backend configuration is its own deliverable in the platform's format (for OurDream, `07 State`; see the adapter). It is never pasted into a text field.
 
+## 5a. Optional field patterns (install only when the card needs them)
+
+- **Capped list:** a field that holds several entries (command slots, active effects, anchors) states its cap in its update rule as a hard limit ("at most N entries; never write an N+1th"), how an entry leaves (oldest first, or the entry the reply names), and that a full list with no entry to drop stays unchanged. Merged writes to list fields tend to append without removing, so the rule names the drop explicitly (on OD see `od-state-adapter.md` §2.5).
+- **World anchors** (open-ended sandbox cards only): when lasting changes to the non-player world cannot be listed in advance and play would break if the model forgot them, one hidden text field holds up to three anchors written `ID | Subject | Key | Fact` (an NPC's new job, a place that burned down, a business that closed). An anchor qualifies only for a change that has happened, lasts beyond the scene, matters later, and is stored nowhere else; moods, plans, rumors, presence, and the player's own state never qualify. A new fact for the same Subject and Key replaces that anchor in place; an anchor is removed only when its fact is undone; when all slots are full and nothing is replaced, nothing new is added (never drop one for being old). The field is a fallback: the current story outranks it, and it never gives a character knowledge of the fact.
+- **Knowledge record** (cards whose play turns on who knows what): see `secrets-and-reveals.md` §4a.
+
 ## 6. Recovery
 
 - **Internal:** if the latest state record is missing or garbled, rebuild the state from established story facts and continue. Never reset to the initial value.
@@ -91,4 +98,5 @@ All **reusable tracker runtime** lives in **ED**: backend protocol, the internal
 - ED names no route-specific person, event, or secret.
 - Stored and derived values never contradict.
 - The backend choice is recorded in 06.
+- Every stage or posture field carries the echo guard in its update rule; every list field states its cap and drop rule.
 - A card with state the recent story cannot rebuild (a displayed date or place, a first-time latch, a suspended power, a timed effect, a stage that gates beats) gets a tracker even when the interview was skipped.

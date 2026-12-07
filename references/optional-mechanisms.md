@@ -14,6 +14,10 @@ If the third answer is "nothing important," omit the mechanism. `Could be useful
 
 Unused slots disappear. Do not write `N/A`, `reserved`, empty headings, or placeholder machinery merely because a template offers a place for it.
 
+## Conditional-mechanism overlap (design time)
+
+When two installed mechanisms may be active in the same turn, test one concrete overlap: who owns the evidence/state, whether they may run in parallel, which effect waits or pauses, and what survives afterward. Examples include a knowledge boundary plus a reveal, or a time skip plus a state latch. Keep the answer inside the actual owning rule if execution depends on it; do not build a universal priority chart or a new per-turn router for an ordinary stable character. When the mechanisms cannot overlap, omit the test.
+
 ## Inner and outer: only when the gap is easy to lose
 
 Say what the character wants others to see, and which signs may show under pressure. Concrete behavior is enough. Do not name a channel or invent a format.
@@ -99,6 +103,8 @@ Separate what the character saw, what they were told, what they infer, and what 
 Keep events that have consequences: a promise made, a fact revealed, an object changed. Pressure may revive an old habit. It does not erase gained knowledge or lived events.
 
 For a light card, one or two runtime lines may do this. For a full architecture rebuild, make the knowledge and continuity distinctions explicit in the ED, but do not invent a router, event system, or large state table unless the fiction genuinely needs one.
+
+Three optional patterns exist for the cases where this is not enough: a knowledge record when later play depends on whether a specific character learned a specific thing (`secrets-and-reveals.md` §4a); unrevealed labels when a character's name or identity is hidden from the player at first (§4b there); world anchors when open-ended sandbox play produces lasting world changes that cannot be listed in advance (`state-tracking.md` §5a). Install each only when its condition holds.
 
 ## Explicit Adult Scene Runtime: binary install
 
