@@ -1,6 +1,6 @@
-# Module: OurDream Platform Layer (shared v2026110706)
+# Module: OurDream Platform Layer (shared v2026111703)
 
-Shared module: kept identical across the author's character-building Skills.
+Shared module. An identical copy ships in ACA and SCB; edit both together.
 Status: these are the Skill author's observations of OurDream (OD), dated where it matters. They are project assumptions, not universal LLM facts. When the user supplies newer evidence, it wins. Never present a guess about platform internals as fact; say it is a guess and suggest a quick test.
 
 Read this module for every build, rebuild, or review aimed at OD.
@@ -10,14 +10,21 @@ Read this module for every build, rebuild, or review aimed at OD.
 - Intro: under 2,000 characters. Target about 1,600 so the cap is never hit.
 - Greeting: under 10,000 characters.
 - Scenario: under 50,000 characters.
-- APD field: 50,000 characters. ED cap not yet observed.
+- APD field: 50,000 characters. ED field: 100,000 characters.
 - Suggested reply: one only, at most 100 characters.
 
 ## 2. What the chat model actually receives
 
-- APD arrives as "Personality Details", after one sentence the platform writes from the card's Personality option. Choose the Personality option that is the closest match to APD, because its sentence is read every turn.
+- APD arrives as "Personality Details". Right before it comes the card's Personality setting, read every turn: a preset option becomes one sentence the platform writes; a Custom entry replaces that sentence with the Custom text (observed Nov 2026). It must match APD: pick the closest preset, or use Custom. When no preset fits (an ensemble card, an unusual character), a Custom of a single punctuation mark (`,`) clears the sentence, so nothing pulls the character toward a stock personality.
 - ED arrives as the extended details. Scenario arrives as `<scenario>`.
-- Age, Occupation, Relationship, Hobby, and Fetish arrive as short labeled fields. A filled Fetish field acts as an always-on trait; fill it only with what should be always on.
+- Age, Occupation, Relationship, Hobby, and Fetish arrive as short labeled fields; one left at None arrives as `Unspecified` or empty (observed Nov 2026). A filled Fetish field acts as an always-on trait; fill it only with what should be always on.
+- **Card-header text:** the Personality setting plus Age, Occupation, Relationship, Hobby, and Fetish load before the APD body in single and group chats alike (added cards included). None of them is shown on the public card page.
+- **Voice** selects the text-to-speech voice only; it is not part of the text the chat model reads (confirmed by the Skill author). Write speech style and verbal mannerisms in APD.
+- **Personality → Custom takes long free text** and passes it whole, line breaks kept (observed Nov 2026 with a text of about 9,800 characters; the exact cap is unverified). It is optional, never the default home of anything:
+  - Use it only for stable text that rarely changes: overflow when APD or ED is near its cap, or content the author wants out of plain view.
+  - It is the hardest field to maintain: it is edited inside the option picker, and the picker tile shows only the first ~20 characters. Deliver it as its own file, `08 Personality`, whose header line (`[08 Personality | <Name> | v1]`) is also the tile label; replace it whole on every change and record the version in 06.
+  - It hides text from the public page and from people who do not think to ask, nothing more: the model quotes it on request, and other cards in a group chat read it.
+  - A Custom text must agree with APD like any other APD text; never let it carry a second version of the character.
 - The player's persona arrives as `<user_details>`.
 - **The Appearance panel and the image prompt never reach the chat model** (observed Nov 2026, single and group chat). They serve image generation only. So the character's look exists in chat only if APD describes it in prose: hair, eyes, height and build, the body details play will need, skin and texture, species or form traits and when they show, usual clothing. Fixed visual invariants still belong in the Appearance panel for images; APD carries the prose version for the chat model.
 - Which tag wraps APD and ED has changed between checks. Tell files apart by their headers and content, never by tag.
@@ -27,15 +34,18 @@ Read this module for every build, rebuild, or review aimed at OD.
 
 - The card the chat was started with loads every field except Intro. A card added to an existing chat loads only APD and ED; its Scenario and Greeting are never read there.
 - A group chat's own Scenario replaces the cards' Scenarios; each character can get its own opening message on that page.
-- Every character in the chat, starter or added, reads the Scenario in use: the starter card's own, or the group chat's own when one is set (verified with the Skill author's test cards). An added card's Scenario is never read, but the shared Scenario is.
+- Every character in the chat, starter or added, reads the Scenario in use: the starter card's own, or the group chat's own when one is set (verified with the Skill author's builder cards). An added card's Scenario is never read, but the shared Scenario is.
 - In group chats `{{user}}` is replaced by the player's persona name, and reading other cards can be slightly lossy and mixed with platform text.
-- The chat history is shared, so any state a card writes into its replies (a hidden block, a footer) is visible to every character. Each card's External tracker fields are kept per card and updated only after that card replies (`od-state-adapter.md` §2.5). An added card's External fields come with it even when its own Scenario is not in use; route-bound ones need the activation marker in `state-tracking.md` §5.
+- The chat history is shared, so any state a card writes into its replies (a hidden block, a footer) is visible to every character. Other characters may also copy that format into their own replies (observed Nov 2026: a tool card added to a group ended its replies with the starter card's event block and image footer). For any card that may share a chat:
+  - Scope output-format rules to this card's own characters: "every reply written by <Name>", not "every reply".
+  - Every hidden block names its owner in its first line; the card prefers the latest block with its own name and ignores unnamed/other-name blocks (`od-state-adapter.md` §1). **Best-effort only:** another model may copy the entire named block, including the owner label. A label is not message-author authentication. Do not add a fake verification protocol.
+  - An image footer names the character it depicts, so a copied footer is recognizable. Each card's External tracker fields are kept per card and updated only after that card replies (`od-state-adapter.md` §2.5). An added card's External fields come with it even when its own Scenario is not in use; route-bound ones need the activation marker in `state-tracking.md` §5.
 - If a card will be added to other chats, what holds under **any** route lives in APD or ED: stable character facts and cross-route runtime (formats, interaction controls, generic knowledge and NPC operation, reusable tracker protocol and route-neutral field logic; see `state-tracking.md` §5). What belongs only to one route (that route's NPCs, events, secrets, relationship state, tracker-slot referents, an Internal-only addressed `[Scenario State]` payload, or route-specific External tracker configuration) stays route-owned. Never move route-only content into ED just so a group chat can see it; that breaks the Scenario swap test. When a bug appears only in group use, check this placement before writing any rule.
 
 ## 4. Macros, hidden text, memory
 
 - `{{user}}` and `{{char}}` macros work. Runtime files use `{{user}}` with they/them unless the user fixed the player's gender; Intro and Greeting address the player as "you".
-- HTML comments are kept in card fields and hidden in chat. State blocks and image footers use them.
+- HTML comments are kept in card fields and hidden in chat. State blocks and image footers use them. A standalone comment line in the middle of a reply is hidden as well, not only a trailing block (observed Nov 2026).
 - Updating a card's definitions does not override patterns already established in an ongoing chat (recent context wins). Test changes in a new chat.
 - OD's long-chat summary memory keeps the gist only. Do not design mechanics that need exact long-range recall (a running ledger, an exact count from fifty turns ago) unless a tracker carries the value (see `state-tracking.md`). Relying on the model's internal memory for such values is a defect.
 

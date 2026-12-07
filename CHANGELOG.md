@@ -2,6 +2,25 @@
 
 # Changelog
 
+## 2026111703
+
+Covers internal builds 2026111701–2026111703.
+
+### Changed
+
+- **07 State is the import code only.** The installer instructions now appear in the delivery chat and are backed up in 06 Notes, so the user can paste the whole 07 file into OD's Import box.
+- **Card-header fields documented.** Voice only selects the text-to-speech voice and is not read by the chat model. A Custom Personality entry replaces the platform's generated personality sentence; a single punctuation mark clears it for cards that no preset fits.
+- **External trackers need a confirmed capability.** An External tracker is used only when the target platform supports it and the user confirms.
+- **Group-chat scoping.** Output rules and hidden blocks are scoped to the card's own characters for cards that may share a group chat.
+
+### Added
+
+- `scripts/check_tracker_07.py`: a static lint for OD 07 import codes, with tests. It checks field types and starts, source references, and the 06 field table (including multi-line Update rules). It tolerates JSON key reordering and a BOM. A pass is not an OD runtime test.
+- Echo guard for stage fields; capped-list and world-anchor field patterns.
+- Optional knowledge record and labels for names not yet revealed.
+- Per-character adult anchors for ensemble cards.
+- Optional stock-phrase library in the drift checklist.
+
 ## 2026110706
 
 The previous public release dates from early October 2026. This release consolidates a month of rebuilding and play-testing.

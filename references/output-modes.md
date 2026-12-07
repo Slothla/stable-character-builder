@@ -35,6 +35,10 @@ For a full default build or rebuild, deliver five separate plain-text card files
 - `05_Greeting.txt`
 - `06_Notes.txt`
 
+## Optional external tracker delivery (platform-neutral gate)
+
+Do not assume the target accepts OurDream State Trackers. Confirm the target platform's external-state capability and the user's external/split choice before creating a platform-specific external file. If unsupported, declined or unknown, keep Internal state or defer External; no `07 State` is emitted. On OD, a confirmed external/split choice produces **OD-only** `07 State` import JSON; give all necessary setup actions in the delivery conversation immediately, with a matching `07 Setup` backup and complete field table in 06 Notes. On other supported platforms use that platform's actual schema and installation guidance, not the OD JSON/UI recipe. Record the selected adapter and user's confirmation in 06.
+
 ## Structural floor for a new build
 
 A simple new character may use a lighter version of the architecture. Named sections are still required in APD, ED, and Scenario, but do not manufacture empty machinery.

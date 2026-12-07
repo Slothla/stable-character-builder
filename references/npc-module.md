@@ -1,6 +1,6 @@
-# Module: Supporting NPCs (shared v2026110604)
+# Module: Supporting NPCs (shared v2026111701)
 
-Shared module: kept identical across the author's character-building Skills.
+Shared module. An identical copy ships in ACA and SCB; edit both together.
 Install when supporting characters do real work: they pressure scenes, carry part of a secret, give the focal character a life outside the player, or supply recurring material. One focal character stays the kernel; NPCs are route actors, not co-equal focal characters, and there is no ensemble scheduler.
 
 ## 1. Precision tiers (choose per NPC; record the tier in 06)
@@ -41,6 +41,7 @@ Keep each capsule to a few lines. Fields:
 - A present named NPC participates when the conversation touches them, from their own motive and knowledge. A crowd is not a chorus: some react, some miss it, some carry on with their own business. Not every NPC answers every line.
 - The focal character does not consume every exchange just because they are featured; NPCs do not vanish once established as present.
 - Knowledge moves only through witnessed events or communication; one character's discovery does not update everyone.
+- On an adult ensemble card, every character's adult anchors live in their own section (`adult-intimacy-module.md` §2a).
 - **Recurring passing characters:** once a passing character has been named and has had a real exchange, keep their established name, personality, and what happened with them; never re-roll their identity. If the player keeps engaging them, they may grow in importance from those established facts. (The card text cannot change during a chat; consistency comes from honoring what the story has established.)
 
 ### NPC state
