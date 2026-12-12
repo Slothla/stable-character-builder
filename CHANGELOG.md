@@ -2,6 +2,19 @@
 
 # Changelog
 
+## 2026121202
+
+### Fixed
+- **Tracker timing follows Reads from.** A field that reads only the user message updates before the reply and can gate it; a field that reads the character reply settles after it. `Both` runs a per-exchange rule twice, so a step reads one side only. The routing rule now allows an External gate fed by the player's message when the state model can judge it reliably.
+- **`{Field name}` is resolved by the model, not replaced by the platform.** The token reaches the model as written; another card in a group sees it raw. An earlier note marked as verified had mistaken the model's resolution for substitution.
+- Removed two statements about Meter minimums that later testing no longer supports.
+
+### Added
+- Group chats: the Scenario is the group-shared layer (shared definitions and start values go there; sister cards keep that section identical); trackers update only on their own card's turns; no card reads another card's tracker; muted cards never move; New Session resets trackers.
+- `{{char}}` resolves to the full Character Name field, hook suffix included: cards that join groups write the character's own name.
+- Reply Format panel settings reach the model and compete with the Greeting's format.
+- Testing notes: a printed status line is not evidence; out-of-character questions do not reliably count as a turn; `Set from a number` bands update in the same turn.
+
 ## 2026121201
 
 ### Added
