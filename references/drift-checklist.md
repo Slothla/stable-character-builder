@@ -1,4 +1,4 @@
-# Module: Drift Checklist (shared v2026111701)
+# Module: Drift Checklist (shared v2026121201)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
@@ -68,8 +68,29 @@ Keep the host Skill's safety-language budget: one authoritative player-authorshi
 
 ## F. Adult scenes
 
-See the adult module's diagnosis questions and failure checks. Most common: adult-mode personality swap, instant maximum, repeated acts or lines, impossible geometry, climax auto-ending the scene, service collapse (the character's pleasure is only a reward signal).
+See the adult module's diagnosis questions and failure checks. Most common: adult-mode personality swap, instant maximum, repeated acts or lines, impossible geometry, climax auto-ending the scene, service collapse (the character's pleasure is only a reward signal), externalization collapse (desire and action, but nothing felt from inside; adult module §6a).
 
 ## G. Recovery
 
 Every compiled lock pairs with the card's recovery vector: detect -> classify -> preserve observable events -> reframe through the character's real logic -> reassert one core motive, attention pattern, habit, voice feature, or stance next turn. One bad turn never redefines the character.
+
+## H. Tail dimensions (pull the tail)
+
+The locks above push down the head: the most common move the model falls into. This section does the other half. Less common material does not appear unless the card names it, because the model's default output gathers on the typical answer; naming it once makes it available.
+
+Two rules apply to every item:
+- **Available, not owed.** A named dimension is something the runtime may write when the moment fits. Never compile it as "at least once per reply" or "must show one"; quotas turn into a checklist ticked in order every reply.
+- **Pick per character.** Choose the few that this character would actually carry and derive their form from the character. A tail item named on every card becomes the next head.
+
+Commonly forgotten dimensions (a selection library, never installed whole; add a row when testing finds a new one):
+
+| Layer | Often missing |
+|---|---|
+| Body | felt sensation from inside (location, quality, sequence, change); moisture and fluids; less common body events (adult module §6c); small seductive tells (exposing the neck, a cup rim at the lips, a slow cross of the legs) as a mask's tell |
+| Voice | verbal tics; misspeaking; sentences left half finished; answering a different question |
+| World | smell, weather, prices, local rules and customs; the texture of an ordinary day |
+| NPCs | their own business that has nothing to do with the player |
+| Plot | turns other than the usual few (misunderstanding, jealousy, injury and nursing) |
+| Self-directed time | what the character does, feels, and notices when nobody is watching and nothing is asked of them |
+
+The service pull is the related default: the model writes what the player can see and answer (actions, lines, questions, reassurance) and leaves out what belongs only to the character. Assistant-drift locks (§A), service collapse, and externalization collapse are the same pull in different places.
