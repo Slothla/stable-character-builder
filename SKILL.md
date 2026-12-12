@@ -325,7 +325,7 @@ If playtesting has already exposed a real failure, use the root-cause order in [
 Only when the Optional Explicit Adult Scene Runtime is enabled, first verify that the module was actually **compiled into this character**, not merely mentioned. Also run the diagnosis questions and failure checks in [references/adult-intimacy-module.md](references/adult-intimacy-module.md) §16 (recurring driver, signature hook, service collapse, attention budget). Another model should be able to answer from the card:
 1. What does this character notice first in adult intimacy?
 2. How do they initiate or shape interaction in a way specific to them?
-3. How does their expression or somatic response change as intensity changes?
+3. How do their felt sensation (from inside), expression, and somatic response change as intensity changes?
 4. How do they generate variation from current context instead of drawing from a generic repertoire?
 5. What character-specific continuation or aftermath directions are available after a peak or pause?
 6. What generic adult-content persona is the character most likely to drift into, and what concrete behavior restores them?

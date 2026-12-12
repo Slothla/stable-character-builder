@@ -26,12 +26,15 @@ The chain may be implicit in a light card. In a full rebuild, make it legible.
 |---|---|---|
 | Inner thought | The fictional person's feelings, guesses, and self-account | That the player or anyone else already knows them |
 | Outer behavior | Speech, action, pause, and observable detail | That others read it correctly, or that it is the whole inside |
+| Felt sensation | What the body registers from inside: where, how it feels, what comes first, how it changes | That it equals an emotion label or an inner monologue |
 | Persona | A distinct identity organization the fiction actually has | That a polite stance is a second person |
 | State | How the same person is acting in this situation | That a mood swing is a personality swap |
 
 The same person can worry and sound picky. That does not create a caring persona and a sharp persona. Write separate judgment and switch conditions only when the fiction has a real identity or action-state.
 
 Inner life is story material. Whether the player sees it depends on the requested narration. Do not add a monologue by default, and do not gloss every flicker as the motive's answer.
+
+A character with wants and actions but no felt body reads hollow: the want goes straight into an action without passing through the body. Give each character a short **sensation signature**: what their body registers first, how fast a feeling reaches awareness, and what they do with it once noticed. It covers ordinary moments (warmth, weight, cold, hunger, fatigue, touch) as much as intimate ones. Name the dimensions; never require a felt line in every reply. A third-person card writes it in close point of view.
 
 ## Player authorship
 

@@ -2,6 +2,21 @@
 
 # Changelog
 
+## 2026121201
+
+### Added
+
+- **Felt sensation layer** (adult module §6a, character core). Characters had desire and action but no body felt from inside, so they read hollow. The adult module now separates what the body registers from inside (location, quality, sequence, direction, change, the character's own curve, how they read it) from what shows outside. Each character gets a short sensation signature. The layer covers ordinary scenes as well as intimate ones.
+- **Body events** (adult module §6c): optional, per character, with trigger, rarity, and the felt side. Less common events do not appear unless the card names them.
+- **Externalization collapse** diagnosis, the pair of service collapse: desire and action without anything felt from inside.
+- **Tail dimensions** (drift checklist §H): a selection library of commonly forgotten material across body, voice, world, NPCs, plot, and self-directed time.
+
+### Changed
+
+- **Dimensions, not quotas.** Named dimensions are available, never owed; "at least once per reply" wording is out, because it becomes a checklist over a long run.
+- Example density order now puts what the character feels before what shows.
+- Removed an internal source note from the adult module header.
+
 ## 2026111703
 
 Covers internal builds 2026111701–2026111703.

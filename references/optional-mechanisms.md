@@ -114,7 +114,7 @@ Install the full module only for fictional adult characters when detailed explic
 - If explicit scenes seem relevant but the request is ambiguous, ask one binary enable/disable question.
 - If disabled, keep sexuality in ordinary character and relationship logic without detailed scene machinery.
 - If enabled, do not ask for explicitness tiers or a content-detail slider. Default to direct, specific, anatomically clear, physically detailed adult rendering, and write that default into ED as an operative line. The user can revise the style later.
-- Keep the pattern library out of the final card. Compile only character-specific sexual logic, scene pacing, physical continuity, somatic response, bounded variation, climax / continuation behavior, and any needed relationship semantics.
+- Keep the pattern library out of the final card. Compile only character-specific sexual logic, scene pacing, physical continuity, felt sensation and somatic response, bounded variation, climax / continuation behavior, and any needed relationship semantics.
 - Do not install universal dominance, submission, kink counts, climax counts, denial rules, aftercare requirements, or other house-style assumptions. Those belong to the character or user request, not the module.
 
 This is a specialized runtime cost, not evidence that the underlying character is intrinsically Runtime-heavy.

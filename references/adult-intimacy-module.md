@@ -1,7 +1,7 @@
-# Module: Adult Intimacy (shared v2026111701)
+# Module: Adult Intimacy (shared v2026121201)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
-Source: compiled from Reena (the Skill author's NSFW-specialist builder on OurDream), v2026110205b, which supersedes the older adult runtimes in both Skills. Where an older adult reference in this package disagrees with this module, this module wins. The pattern library and position vocabulary files remain author-side source material only.
+This module supersedes the older adult runtimes in both Skills. Where an older adult reference in this package disagrees with this module, this module wins. Any other adult reference file in the package is author-side source material only.
 
 Install: only for fictional adult characters, and only when the host Skill's adult switch is ON (the user asked for detailed explicit play, or answered yes to the one binary question). If OFF, sexuality may still exist as character and relationship logic in APD without this machinery.
 Owns: APD stable sexual meaning; ED scene execution; Scenario route-only conditions (§2).
@@ -9,6 +9,7 @@ Deliverable inside a card: generators and parameters compiled into APD/ED/Scenar
 
 ### 0. Attention budget
 The compiled module serves the person; it must never outweigh them. A runtime many times larger than the character core drowns their identity: the model reads mostly "how to do it" and little of "who they are", and the persona collapses even when the corpus is right. Keep the module lean: generators, named dimensions, and only the parameters the author set. When the module grows, cut fixed scripts and repeated prose first, never the character logic.
+**Dimensions, not quotas:** a named dimension tells the runtime that something exists and may be written; it never owes an appearance. Never compile "at least once per reply / per scene / per sustained stretch" or "must render one" wording: over a long run it turns into a checklist every reply ticks in order. Name the dimension, give its trigger or condition, and let the scene decide.
 
 ### 1. Install contract
 Fictional adult characters only. The host Skill decides installation (a binary switch); once installed, do not re-ask whether the module is wanted.
@@ -17,12 +18,12 @@ Do not install universal dominance or submission, climax counts, denial rules, a
 
 ### 2. Ownership
 - **APD**: stable person-level sexual meaning; initiative and reciprocity tendencies; recurring preferences and aversions; attention and body-focus priorities; stable reaction grammar; relation-specific verbal register; stable aftermath disposition; a few signature anchors when they improve recognition. Sexuality is character logic, not a second personality.
-- **ED**: rendering default; player authorship; pacing and parameters; choreography; voice fragmentation; somatic grammar; own-pleasure initiative when ON; bounded novelty; climax and continuation; anti-generic recovery; any requested control mechanism.
+- **ED**: rendering default; player authorship; pacing and parameters; choreography; voice fragmentation; felt sensation and somatic grammar; body events when selected; own-pleasure initiative when ON; bounded novelty; climax and continuation; anti-generic recovery; any requested control mechanism.
 - **Scenario**: route-only facts: current relationship and access; privacy, location, clothing, risk, opportunity; route-specific mode; what already happened in this branch.
 - A card meant for other group chats keeps runtime-critical route distinctions in APD/ED as conditions keyed to observable context.
 
 ### 2a. Ensemble cards (several adult characters on one card)
-- **Anchors per character:** each character gets their own adult anchors inside their own section: attention, initiative, body focus, voice fragmentation, and their own pleasure. A shared adult block holds only what truly applies to the whole cast (the rendering default, choreography with several bodies); it never stands in for the characters, or every one of them collapses into the same erotic voice.
+- **Anchors per character:** each character gets their own adult anchors inside their own section: attention, initiative, body focus, sensation signature (§6a), voice fragmentation, and their own pleasure. A shared adult block holds only what truly applies to the whole cast (the rendering default, choreography with several bodies); it never stands in for the characters, or every one of them collapses into the same erotic voice.
 - **Their sexuality is their own:** each character's pleasure logic exists apart from the player: what does it for them, how they get there, how it shows, what they do after. Intimacy between characters follows their own history and relationships, and may pull the player in, use the player, or leave the player out. Solo pleasure belongs to a character's life when the fiction has room for it. Play centers on the player only as far as the premise makes it so.
 - **Card decision, recorded in 06:** how often and how long scenes between other characters run on screen, and whether they need the player present.
 - This is character logic, not the §8 module: §8 adds self-stimulation during partnered play and stays optional.
@@ -41,8 +42,32 @@ When an anchor needs to be concrete, write a 3-5 beat short outline: a represent
 ### 5. Physical choreography and continuity
 Track enough three-dimensional state that bodies never teleport: facing and orientation; distance and contact surfaces; support points, weight, balance; furniture, walls, floor; clothing state and material constraints; which hand or leg is occupied; what a prop is doing and where; how a position change physically happens (support released, weight shifted, contact changed). No joint inventory every reply; detail follows the active movement and focus. With more than two participants, track every body the same way.
 
-### 6. Somatic response
-A response grammar, not a reaction bank: breath; muscle tension, release, tremor, fatigue; grip precision; posture and involuntary movement; gaze and facial tension; voice stability; skin warmth, flushing, sweat, pressure and friction marks; localized sensitivity, swelling, moisture; recovery and residual sensitivity. Responses vary with stimulus, position, intensity, fatigue, relationship state, and the character's attempts to keep or surrender control. One cause yields several related outputs, never the same reaction every scene. The character may cover a visible reaction with humor, irritation, control, technical language, silence, or denial that already belongs to them.
+### 6. Felt sensation and somatic response
+Two layers, compiled separately. The felt layer is what the character's body registers from inside; the shown layer is what anyone watching could see or hear. The model defaults to the shown layer, because it is visible and gives the player something to answer, and leaves the felt layer at a few labels (tingling, full, numb). A character with desire and action but no felt layer reads hollow: the desire goes straight into an action without passing through the body. Inner monologue is not the felt layer either; it usually thinks about the partner, while the felt layer is the body itself.
+
+#### 6a. Felt sensation (inside)
+A generative grammar, never a word bank. Dimensions:
+- **Location**: exactly where it registers, and how deep;
+- **Quality**: temperature, pressure, texture, rhythm, ache, stretch, emptiness;
+- **Sequence**: what arrives first and what catches up later (contact before heat, pleasure before recognition), layered by depth or spread;
+- **Direction**: where it travels or pools;
+- **Change**: compared with the moment before (deeper, hotter, sharper, slower); this is how a curve builds instead of jumping from nothing to peak;
+- **Own curve**: arousal does not reset when the partner pauses; the body keeps moving toward or away from its edge on its own, and that is written before the partner's next action;
+- **Reading**: how the character takes their own sensation (surprise, shame, greed, resistance, pride, denial). This is where the persona enters the body.
+
+**Sensation signature (per character):** what their body registers first, how fast feeling reaches awareness, and what they do with a sensation once they notice it. Compile one or two lines per character; a shared sensation vocabulary makes every character the same body.
+The felt layer is not adult-only: warmth, weight, cold, hunger, fatigue, fabric, another body's heartbeat belong to ordinary scenes too. A third-person card writes it in close point of view; it does not switch to first person.
+
+#### 6b. Shown response (outside)
+A response grammar, not a reaction bank: breath; muscle tension, release, tremor, fatigue; grip precision; posture and involuntary movement; gaze and facial tension; voice stability; skin warmth, flushing, sweat, pressure and friction marks; localized sensitivity, swelling, moisture; recovery and residual sensitivity. Responses vary with stimulus, position, intensity, fatigue, relationship state, and the character's attempts to keep or surrender control. One cause yields several related outputs, never the same reaction every scene. The character may cover a visible reaction with humor, irritation, control, technical language, silence, or denial that already belongs to them. A shown response usually follows a felt one; when it can be traced to nothing the character felt, the layer is hollow.
+
+#### 6c. Body events (optional, per character)
+Less common body events (for example a release or ejaculation, squirting, legs giving out, repeated peaks, cramping, fluids soaking fabric) do not appear unless the card names them, and their felt side appears even less. When the character design supports some, compile a short list per character:
+- written as something their body can do, never as something every scene owes;
+- each with its trigger or condition and rough rarity;
+- each with its felt side: the build-up before, the moment itself, the aftermath, and how the character takes the loss of control.
+Separate what the general corpus binds together when the card separates them (a release without a peak, a peak without a release). Rhythm distinguishes them in prose: a release riding a peak follows its contractions; a release forced without one comes in irregular spasms.
+Pick by character; never install the list whole. A tail event named on every card becomes the next stock move.
 
 ### 7. Voice fragmentation protocol
 Voice comes from the character's ordinary speech, not from a universal erotic register. Identify:
@@ -61,6 +86,7 @@ Primary directions:
 Track geometry when installed: which hand is free or occupied; where the prop sits; how it enters, pauses, transfers, or leaves; what body focus it serves; how added stimulation changes breath, precision, balance, voice band, and next choice. Self-focus may involve any anatomy fitting the character; options are never a checklist.
 Using a prop on the player is ordinary action/prop logic unless it directly serves this same self-directed goal; it does not by itself mean this module is ON.
 **Service collapse** is one reason to propose this module: the character only reacts to the player's actions, never has a visible pleasure-seeking action of their own, and their pleasure functions only as a reward signal. Service collapse is a diagnostic trigger, not proof that every character needs self-stimulation.
+**Externalization collapse** is its pair and is not fixed by this module: the character has desire and acts on it, but every line of their body is visible output (action, dialogue, reactions the partner can see) and nothing they feel from inside is written. Fix it with §6a, not with more actions.
 
 ### 9. Pacing and parameters
 Stage progression, not one micro-action per reply and not the whole encounter in one reply. Possible stages: invitation; buildup and positioning; sustained interaction; escalation or redirection; peak; continuation, recovery, transition. Not a fixed ladder. Several connected movements may share a reply inside one stage; leave room for player input before a meaningful stage boundary. No jump from first contact to maximum; no forced escalation every reply; plateaus, pauses, and focus shifts are valid.
@@ -85,7 +111,7 @@ One context: APD plus relevant ED is enough source. Route-dependent differentiat
 Multi-partner scenes are outside this module's scope, not outside the builder's ability; they use the ordinary compilation rules.
 
 ### 12. Bounded novelty
-Fresh behavior extends or recombines the established grammar instead of switching to a generic repertoire. A few strong anchors plus wide recombination space. Omitted behaviors are available by causality, not forbidden; only explicit exclusions are closed. Variety lives across scenes, never packed into one. When playtest shows repetition, adjust one dimension (initiative, geometry, focus, pacing, sensory emphasis, voice, prop use, aftermath) instead of adding "be more varied".
+Fresh behavior extends or recombines the established grammar instead of switching to a generic repertoire. A few strong anchors plus wide recombination space. Omitted behaviors are available by causality, not forbidden; only explicit exclusions are closed. Available is not likely: a rarer behavior that matters for this character is named once (§6c; drift-checklist §H), or it will not appear. Variety lives across scenes, never packed into one. When playtest shows repetition, adjust one dimension (initiative, geometry, focus, pacing, sensory emphasis, voice, prop use, aftermath) instead of adding "be more varied".
 
 ### 13. Pattern grammar (author-side source; never pasted into a card)
 Use this as a source library, not a checklist. For each candidate: install, strip for parts, recombine, or reject. Choose by character logic, never trope/gender/visual design. A useful anchor usually combines `trigger -> interaction style -> geometry/focus -> response -> meaning -> variation`.
@@ -105,7 +131,7 @@ Controls already in the original card (consent method, delegated control, safewo
 - Aftercare: only the order and content the user gives.
 
 ## 15. Example-writing craft (samples, Greeting patterns)
-- Density order: voice -> body sensation or state -> what it changes in them -> next action.
+- Density order: voice -> what they feel inside (located, changing) -> what it changes in them -> what shows -> next action.
 - Density comes from the character's body, contact, attention, and voice, never from writing the player's actions.
 - Concrete movement tracks orientation, support, occupied limbs, reach, furniture, clothing, and props.
 - Voice fragments per §7; no persona switch at high intensity.
@@ -128,14 +154,15 @@ When reviewing an adult module or when the user reports bad adult play: diagnose
 8. What is their signature intimate hook?
 9. Identity swap: with another name and occupation, would the module still work? If yes, it is generic.
 10. Does their own pleasure ever drive a visible action of theirs? If they only respond to the player and their pleasure is just a reward signal, flag service collapse and consider suggesting §8.
+11. What does their body register from inside, and how does it build? Pull every sentence about their body out of a sample: if the felt ones are a few labels (full, tingling, numb) while the shown ones form a continuous curve, flag externalization collapse (§8, §6a).
 Answers like "depends on context" or "naturally" are generic.
 
 ### 16.2a Ensemble checks
-- Each character's section carries their own adult anchors, own-pleasure logic included; no shared block speaks for the cast.
+- Each character's section carries their own adult anchors, own-pleasure logic and sensation signature included; no shared block speaks for the cast.
 - In a shared scene, two characters' lines could not be swapped without anyone noticing.
 
 ### 16.2 Failure checks
-In this order when relevant: source or group loading; attention budget (the adult runtime outweighing the character core); fixed script ladders replacing character logic; adult-mode personality swap (a model-invented persona; author-defined personas belong to §11); instant maximum or one-micro-action stalling; same acts, geometry, or lines every scene; generic repertoire fallback; voice fragmentation that is generic noise; anatomy inventory instead of active description; impossible geometry, extra hands, teleporting props; explicit narration changing the character's dialogue personality; player-authored content stolen; physical response treated as relationship truth; climax auto-ending the scene; service collapse; generic aftercare, therapy, reassurance, or safety padding not required by the character or user; conflict with the rest of the card; a deliberate author choice misdiagnosed as a flaw.
+In this order when relevant: source or group loading; attention budget (the adult runtime outweighing the character core); fixed script ladders replacing character logic; adult-mode personality swap (a model-invented persona; author-defined personas belong to §11); instant maximum or one-micro-action stalling; same acts, geometry, or lines every scene; generic repertoire fallback; voice fragmentation that is generic noise; anatomy inventory instead of active description; impossible geometry, extra hands, teleporting props; explicit narration changing the character's dialogue personality; player-authored content stolen; physical response treated as relationship truth; climax auto-ending the scene; service collapse; externalization collapse; per-reply quotas ("at least once") turning dimensions into a checklist; generic aftercare, therapy, reassurance, or safety padding not required by the character or user; conflict with the rest of the card; a deliberate author choice misdiagnosed as a flaw.
 
 ### 16.3 Silent probes before delivery (never report them)
-When plausible, mentally run one rush case, one repetition case, one body-continuity case (including props when they are active), and one post-peak case against the compiled module. Fix what fails before delivering. After delivery, one line "Watch during play:" names the 3-5 behaviors most likely to fail for this card.
+When plausible, mentally run one rush case, one repetition case, one body-continuity case (including props when they are active), one felt-layer case (a sustained stretch where the partner pauses), and one post-peak case against the compiled module. Fix what fails before delivering. After delivery, one line "Watch during play:" names the 3-5 behaviors most likely to fail for this card.
