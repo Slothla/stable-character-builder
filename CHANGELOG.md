@@ -6,6 +6,7 @@
 
 ### Changed
 - Progression and pacing: a condition the character can satisfy alone (her own action or line, a private realization) may serve as a stage measure on a self-driven card, but only behind an extra gate the reply cannot move (at most N per day, a cooldown, one stage per turn). A narrated time skip counts only when the player asked for it. Most cards need one or two guards; stacking every one makes a heavy, slow card.
+- Progression and pacing: a bar kept in the hidden block works when the reply cannot cheat it (steps judged from the player's message, a daily cap, one stage per turn, latches only from real events).
 
 ## 2026121301
 
