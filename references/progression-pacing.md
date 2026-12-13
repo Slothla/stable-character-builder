@@ -15,7 +15,9 @@ The model rushes: left alone it jumps to the next stage, the reveal, the confess
 - **Player-triggered:** the stage needs a specific thing from the player (a question asked, a place entered, a choice made).
 - **Time floor:** not before day N, or at most one stage per day or per scene, on top of any of the above.
 
-**Who can feed the measure** is the check that catches rushing: the player's words or actions, a platform count or computed field, dice, a separate tracker model (on a platform with one, even an emotional judgment is a legitimate, scorable check), a world event on a carrier. A condition the character or narration can satisfy alone (her own action or line, a private realization, a narrated time skip) is not a measure; used as one, it opens in a single reply. When the author wants the character to push herself on, record it in 06 and keep at least a time floor or a cap.
+**Who can feed the measure** is the check that catches rushing: the player's words or actions, a platform count or computed field, dice, a separate tracker model (on a platform with one, even an emotional judgment is a legitimate, scorable check), a world event on a carrier. A condition the character can satisfy alone (her own action or line, a private realization) opens in a single reply when used bare. It can still serve as a measure, as on a self-driven card, but only behind an extra gate the reply cannot move: at most N per day, a cooldown between steps, at most one stage per turn. A narrated time skip never counts unless the player asked for the skip.
+
+Most cards need one or two of these guards. Stacking every one makes a heavy, slow card; add guards for the rush you actually expect.
 
 A gate makes something available; it never schedules it.
 
