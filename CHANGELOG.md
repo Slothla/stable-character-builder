@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 2026121302
+
+### Changed
+- Progression and pacing: a condition the character can satisfy alone (her own action or line, a private realization) may serve as a stage measure on a self-driven card, but only behind an extra gate the reply cannot move (at most N per day, a cooldown, one stage per turn). A narrated time skip counts only when the player asked for it. Most cards need one or two guards; stacking every one makes a heavy, slow card.
+
 ## 2026121301
 
 ### Added
