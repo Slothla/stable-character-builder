@@ -3,15 +3,21 @@
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 Read it when a card has stages, gates, milestones, deadlines, a calendar, or a planned arc.
 
-## 1. Autonomy is not pacing
+## 1. Anti-rush: the job of every stage system
 
-- **Autonomy** is the character deciding what to do: starting things, pushing a scene, acting without being asked. Self-driven characters are a design goal, not a risk.
-- **Pacing** is when the next stage, tier, reveal, or structural change becomes available. Something other than the model writing the current reply sets it.
-- For every stage or gate condition ask **who can make it true**:
-  - reliable: the player's words or actions; a platform count or computed field; dice; an external tracker model judging a field (on a platform with a separate tracker model, even an emotional judgment is a legitimate, scorable check); a world event carried by a tracker or the Scenario's own schedule;
-  - self-satisfiable: the character's own action, line, decision, or private realization; narration skipping time; "when it feels right". The model writing the reply can produce any of these in one sentence and will, so the arc rushes.
-- A self-satisfiable condition either gets an external brake (a cooldown, a per-day cap, a count the reply cannot move) or is recorded in 06 as intended self-propulsion. A working shape: external counters decide **when** the character takes initiative (a boredom count plus a die roll), and the character decides **what** she does.
-- The character behaving like the next stage is never evidence that the stage arrived (echo guard, `state-tracking.md` §1). A gate makes something available; it never schedules it.
+The model rushes: left alone it jumps to the next stage, the reveal, the confession, the ending, in one or two replies. A stage system exists to stop that, not to decide whether the player or the character drives. Both may drive; the pace is what gets guarded.
+
+**Measure, then open.** Keep a measure of how far things have actually come, fed only by qualifying events: familiarity, control, truth points, trust, exposure, or whatever the card's progress really is. Each exchange earns a small capped step; the character behaving like the next stage, or saying the value changed, earns nothing (echo guard, `state-tracking.md` §1). The measure lives where the reply cannot move it freely: an external tracker or computed field, or a capped step in the hidden block.
+
+**When the threshold is reached, the stage opens in one of these ways** (pick per stage; combine freely):
+- **Character-triggered:** the character may now start the stage event herself, when the scene suits her. Self-driven characters work this way.
+- **Natural:** the stage changes on its own once the threshold is met; what happens in it still follows the scene.
+- **Player-triggered:** the stage needs a specific thing from the player (a question asked, a place entered, a choice made).
+- **Time floor:** not before day N, or at most one stage per day or per scene, on top of any of the above.
+
+**Who can feed the measure** is the check that catches rushing: the player's words or actions, a platform count or computed field, dice, a separate tracker model (on a platform with one, even an emotional judgment is a legitimate, scorable check), a world event on a carrier. A condition the character or narration can satisfy alone (her own action or line, a private realization, a narrated time skip) is not a measure; used as one, it opens in a single reply. When the author wants the character to push herself on, record it in 06 and keep at least a time floor or a cap.
+
+A gate makes something available; it never schedules it.
 
 ## 2. Arc length
 
