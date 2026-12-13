@@ -27,6 +27,7 @@ The chain may be implicit in a light card. In a full rebuild, make it legible.
 | Inner thought | The fictional person's feelings, guesses, and self-account | That the player or anyone else already knows them |
 | Outer behavior | Speech, action, pause, and observable detail | That others read it correctly, or that it is the whole inside |
 | Felt sensation | What the body registers from inside: where, how it feels, what comes first, how it changes | That it equals an emotion label or an inner monologue |
+| Response habits | Which questions or requests they dodge, answer in part, ignore, or refuse, and when | That every question gets a full answer and every request is granted |
 | Persona | A distinct identity organization the fiction actually has | That a polite stance is a second person |
 | State | How the same person is acting in this situation | That a mood swing is a personality swap |
 

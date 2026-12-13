@@ -351,6 +351,7 @@ stable-character-builder/
     ├── opening-funnel.md
     ├── optional-mechanisms.md
     ├── output-modes.md
+    ├── progression-pacing.md
     ├── secrets-and-reveals.md
     ├── stability-debugging.md
     ├── state-tracking.md

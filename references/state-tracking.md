@@ -1,4 +1,4 @@
-# Module: State Tracking (shared v2026111702)
+# Module: State Tracking (shared v2026121301)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 Purpose: once the host Skill decides a card needs persistent state (a tracker), this module defines the fields and decides **who maintains each field** (the backend). It is platform-neutral. How a backend is physically carried on a given platform lives in a platform adapter; for OurDream that is `od-state-adapter.md`. Field names, `{placeholders}`, HTML comments, and panel settings are adapter details, not part of the tracker's definition.
@@ -14,6 +14,8 @@ Purpose: once the host Skill decides a card needs persistent state (a tracker), 
 - **Ordered beats and presence:** a card whose beats must happen in order stores the next one due by name. A character who leaves scenes has their whereabouts stored (`present / away@place`), so they cannot overhear or reappear by coincidence.
 - **Update rules:** for each field, in plain language: what event changes it, by how much, what never changes it, plus a few hard positive and hard negative examples. The character's own actions and the mere passing of time never raise a relationship value by themselves. Write progression in narrative language (what becomes reachable in the scene), not in consent or legal vocabulary (`drift-checklist.md` §E).
 - **Echo guard:** a stage, posture, or relationship value changes only on an exchange event that meets its update rule. The character's own reply behaving like the next stage (warmer, more open, more possessive) is not that event, and neither is the character saying the value changed; otherwise every reply that leans one way pushes the value further that way. One reply out of character holds the value; a step back needs its own qualifying event. Write this into the field's update rule, not as a separate wall.
+- **Facts, not readings:** a stored value records what happened or what can be observed (she turned the talk back to the budget). A reading of motive (still hiding behind work) is stored only labeled with whose reading it is, never as shared truth.
+- **Who sets the pace:** a stage or gate condition the character can satisfy alone (her own action or line, a narrated time skip) needs an external brake or an intent note in 06 (`progression-pacing.md` §1).
 - **Intensity is not meaning:** arousal or scene-intensity values never turn into trust, love, or disclosure.
 - **Player authorship:** no backend ever invents the player's thoughts, feelings, consent, or actions.
 

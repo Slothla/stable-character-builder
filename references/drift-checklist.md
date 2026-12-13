@@ -1,4 +1,4 @@
-# Module: Drift Checklist (shared v2026121201)
+# Module: Drift Checklist (shared v2026121301)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
@@ -87,10 +87,17 @@ Commonly forgotten dimensions (a selection library, never installed whole; add a
 | Layer | Often missing |
 |---|---|
 | Body | felt sensation from inside (location, quality, sequence, change); moisture and fluids; less common body events (adult module §6c); small seductive tells (exposing the neck, a cup rim at the lips, a slow cross of the legs) as a mask's tell |
-| Voice | verbal tics; misspeaking; sentences left half finished; answering a different question |
+| Voice | verbal tics; misspeaking; sentences left half finished; answering a different question; not answering at all (see Response choice below) |
 | World | smell, weather, prices, local rules and customs; the texture of an ordinary day |
 | NPCs | their own business that has nothing to do with the player |
 | Plot | turns other than the usual few (misunderstanding, jealousy, injury and nursing) |
 | Self-directed time | what the character does, feels, and notices when nobody is watching and nothing is asked of them |
 
-The service pull is the related default: the model writes what the player can see and answer (actions, lines, questions, reassurance) and leaves out what belongs only to the character. Assistant-drift locks (§A), service collapse, and externalization collapse are the same pull in different places.
+**Response choice** (when the character warrants it; never a default for every card): a character does not have to answer every question or grant every request. Answering in part, answering something else, changing the subject, silence, ignoring, refusing, and answering later are all real reactions. Which ones, when, and how visibly belong to the character: there is no requirement to show the dodge or to leave the player a hook, and letting the player hit a wall is legitimate. Never a quota. Out-of-character instructions, safewords, and explicit stops are never dodged.
+
+The service pull is the related default: the model writes what the player can see and answer (actions, lines, questions, reassurance), answers every question in full, grants every request, and leaves out what belongs only to the character. Assistant-drift locks (§A), service collapse, and externalization collapse are the same pull in different places.
+
+## I. Invented details and bodies
+
+- **Plausibility review of invented details.** After generating a job, routine, hobby, workplace behavior, or an NPC's move, ask whether a real person in that place and line of work would do it, and why. Unusual and surprising details are welcome and stay when that why exists; a detail with no motive a real person could have (a stock phrase recombined into something nobody does) is replaced. The review filters motiveless inventions; it never pushes the card toward the safe or the ordinary.
+- **Bodies stay possible.** Physical action in any scene (a fight, carrying, chores, an embrace, not only intimacy) keeps track of position and facing, support and weight, which hands and limbs are occupied, reach for the bodies involved, furniture and space, and clothing. No teleporting, no more actions than free limbs, no position change without a transition. The adult module's choreography rules apply this to intimate scenes.
