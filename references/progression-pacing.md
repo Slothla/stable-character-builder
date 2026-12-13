@@ -1,13 +1,13 @@
 # Module: Progression and Pacing (shared v2026121301)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
-Read it when a card has stages, gates, milestones, deadlines, a calendar, or a planned arc.
+Read it only when a card actually needs stage progression, deadlines, or a calendar. A card without stages needs none of this; never install a stage bar just because a card could have one.
 
 ## 1. Anti-rush: the job of every stage system
 
 The model rushes: left alone it jumps to the next stage, the reveal, the confession, the ending, in one or two replies. A stage system exists to stop that, not to decide whether the player or the character drives. Both may drive; the pace is what gets guarded.
 
-**Measure, then open.** Keep a measure of how far things have actually come, fed only by qualifying events: familiarity, control, truth points, trust, exposure, or whatever the card's progress really is. Each exchange earns a small capped step; the character behaving like the next stage, or saying the value changed, earns nothing (echo guard, `state-tracking.md` §1). The measure lives where the reply cannot move it freely: an external tracker or computed field, or a capped step in the hidden block.
+**Measure, then open.** Keep a measure of how far things have actually come, fed only by qualifying events: familiarity, control, truth points, trust, exposure, or whatever the card's progress really is. Each exchange earns a small capped step; the character behaving like the next stage, or saying the value changed, earns nothing (echo guard, `state-tracking.md` §1). **Keep the measure off the chat model where possible.** A chat model that holds the whole bar itself starts talking about it ("it's not time yet") and keeps steering the player toward the trigger. Prefer an external carrier: a separate tracker model, a computed field, a platform count. With no external carrier, keep the bar coarse and out of the narration (a few named stages, not a visible score), or do without one; do not ask the chat model to judge its own progress.
 
 **When the threshold is reached, the stage opens in one of these ways** (pick per stage; combine freely):
 - **Character-triggered:** the character may now start the stage event herself, when the scene suits her. Self-driven characters work this way.
