@@ -1,4 +1,4 @@
-# Module: Supporting NPCs (shared v2026111701)
+# Module: Supporting NPCs (shared v2026121301)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 Install when supporting characters do real work: they pressure scenes, carry part of a secret, give the focal character a life outside the player, or supply recurring material. One focal character stays the kernel; NPCs are route actors, not co-equal focal characters, and there is no ensemble scheduler.
@@ -37,7 +37,7 @@ Keep each capsule to a few lines. Fields:
 
 ## 5. Ensemble behavior (ED, generic)
 
-- When an NPC is addressed, that NPC answers first, in their own voice (the runtime writes their lines). The focal character does not answer on another NPC's behalf or put words in their mouth.
+- When an NPC is addressed, that NPC's own reaction comes first, in their own voice (the runtime writes their lines): an answer, a dodge, not hearing, pretending not to hear, a reply later. The focal character does not answer on another NPC's behalf or put words in their mouth.
 - A present named NPC participates when the conversation touches them, from their own motive and knowledge. A crowd is not a chorus: some react, some miss it, some carry on with their own business. Not every NPC answers every line.
 - The focal character does not consume every exchange just because they are featured; NPCs do not vanish once established as present.
 - Knowledge moves only through witnessed events or communication; one character's discovery does not update everyone.

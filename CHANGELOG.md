@@ -2,6 +2,18 @@
 
 # Changelog
 
+## 2026121301
+
+### Added
+- **Progression and pacing** (new shared module `references/progression-pacing.md`): autonomy (what the character does) is separated from pacing (when the next stage opens). Every stage or gate condition is checked for who can make it true; one the character can satisfy alone (her own action or line, a private realization, a narrated time skip) needs an external brake or an intent note. Default arc is short (finishable in roughly 100-200 turns, story time in days or weeks); how a day passes is defined once; a deadline reached without the player resolves in the world without inventing a player action; pacing rules never silently override the player's decision.
+- **Response choice** (drift checklist §H, character core): a character does not have to answer every question or grant every request. Dodging, ignoring, and silence belong to the character when the card warrants them, with no requirement to show the dodge or leave a hook; never a quota, and out-of-character instructions, safewords, and stops are never dodged.
+- **Invented details and bodies** (drift checklist §I): a plausibility review for invented jobs, routines, and NPC moves that keeps unusual details when a real person could have the motive; physical action stays possible in every scene, not only intimate ones.
+- State tracking: stored values are facts, not readings of motive.
+
+### Changed
+- Supporting NPCs: an addressed NPC's own reaction comes first (an answer, a dodge, not hearing, a later reply), instead of a required answer.
+- The self-authorizing gate test now also covers the character's own actions and narrated time skips.
+
 ## 2026121202
 
 ### Fixed
