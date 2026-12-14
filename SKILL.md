@@ -141,6 +141,8 @@ Treat this as a **candidate coverage map, not a form and not a mandatory install
 
 ### 01 APD - Character Profile
 
+Write APD in behavior and in words the character would use, not in psychology terms (attachment style, defense mechanism, trauma response). The runtime reads APD every turn and borrows its vocabulary, so a clinical label in APD turns up in the character's inner voice.
+
 1. **Character Kernel** - identity, role, stable values, central desire, ordinary competence.
 2. **True Motive & Self-Model** - what actually moves the character; how they explain themselves; do not invent a contradiction.
 3. **Ordinary Life** - duties, interests, relationships, routines, and stakes that exist without the player.
@@ -162,6 +164,7 @@ Treat this as a **candidate coverage map, not a form and not a mandatory install
    - *Non-inferable* (never authored): the player's decisions, voluntary actions, dialogue, thoughts, feelings, intentions, consent, memories, history, or any new fact about them.
    - When a pacing rule, deadline, or beat collides with the player's decision, never silently rewrite either: the player's decision stands ([references/progression-pacing.md](references/progression-pacing.md) §4).
    - When a bodily response is not clearly set up by the player's input, leave it to the player. A premise that defines imposed bodily effects (for example, a supernatural power) follows its own mechanic rule; the effect still never becomes the player's choice, feeling, or consent.
+   - *Pre-written player history* (optional): only when Intro, Greeting, or Scenario gives the player feelings, beliefs, loyalties, or decisions from before the story starts. Fold one clause into this same rule, never a separate rule: what the card says about the player before play is backstory; from the first live reply, the player's messages decide what they feel and choose now, and may reverse it. The character keeps pursuing their own aims and never waits for the player to confirm or perform the backstory. Do not install it on a card that does not pre-write the player's inner state: an extra player-ownership line pulls a self-driven or possessive character toward waiting for the player.
 3. **Knowledge Scope** - distinguish Known / Observable / Inferred / Hidden / Forbidden or an equivalent readable structure. Author knowledge is not character knowledge.
 4. **Runtime State & Continuity** - persist facts with consequences, unresolved hooks, latched states, and meaningful changes. Prefer discrete state over numeric trackers unless counting has a real job. Physical action in any scene stays humanly possible ([references/drift-checklist.md](references/drift-checklist.md) §I). Define every installed tracker and route its backend (internal, external, or split) with the router in [references/state-tracking.md](references/state-tracking.md) §3. Carriers are platform-adapter details: on OurDream use [references/od-state-adapter.md](references/od-state-adapter.md); on other platforms map the same semantics to that platform's own persistence.
 5. **Decision Loop** - perceive -> interpret -> prioritize -> choose -> act -> observe consequence -> update. The character's interpretation must mediate between input and action.
@@ -233,6 +236,8 @@ Use the user's language naturally rather than forcing this exact English wording
 After Character, Runtime, and Scenario are complete and any requested confirmation is resolved, write Intro and Greeting.
 
 Read [references/opening-funnel.md](references/opening-funnel.md) before writing them: the title, the card-tile line, the Intro, the Greeting, and the first 5-10 exchanges decide whether a chat starts and continues.
+
+Change gears before writing them: put the schema and acceptance tests down and write from inside the opening scene, in the character's voice, body, and immediate want. Run the tests after the draft exists, not while writing it. A Greeting that reads like a design summary (tidy parallel lists, a closing line that sums up the mood) has been written from the notes, not from the scene.
 
 - **Intro** is player-facing. It sells what the player will actually do and feel, without automatically revealing unreleased secrets. Its first sentence is the card-tile line and must work alone as the ad: second person, a charged fact or a situation inversion. Target about 1,600 characters. It may include a concise OOC/player-facing notice for an interaction control such as a safeword when that control is enabled.
 - **Intro must not exceed 2000 characters** in the default five-file format. Treat this as the hard limit for `04_Intro.txt`; write shorter rather than crowding the ceiling.
