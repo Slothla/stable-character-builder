@@ -2,6 +2,17 @@
 
 # Changelog
 
+## 2026121401
+
+### Changed
+- Writing the opening: before Intro and Greeting, change gears: put the schema and tests down and write from inside the opening scene; run the tests after the draft exists.
+- APD is written in behavior and the character's own words, not psychology terms; the runtime borrows APD's vocabulary every turn.
+- Pre-written player history now sits under ED item 2 (player authorship), where it compiles.
+
+### Removed
+- Opening funnel §6a: two lines that steered the short-reply probe toward winding down ("do not require perpetual escalation or override a user's wish to end play"; "a quiet premise can pass through a natural pause"). Refusal can still close one branch and the character can still withdraw or let time pass.
+- Character core: sections that restated rules owned elsewhere (facet activation, wrong attractors, recovery vector, player authorship) are now short pointers plus their character-side additions.
+
 ## 2026121302
 
 ### Changed
