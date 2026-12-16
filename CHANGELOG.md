@@ -2,6 +2,16 @@
 
 # Changelog
 
+## 2026121601
+
+### Added
+- Adult intimacy (§6a, §6b, §9): **focus** (in one beat, the single most prominent point of contact, written fully, not a tour of every layer); **fluids** written as state and direction of change, not a fixed phrase; **hearing oneself** as an optional per-character loop (the reaction to one's own sound feeds the body); **carry-over between scenes** (what built up outside a scene sets how the character enters the next one, plus one short body beat while moving through public space on cards with a running body state).
+- Drift checklist: **check the Greeting** after compiling a lock (the Greeting's example outweighs an ED rule); **sets must outlast demand** (a draw-every-time, no-repeat-per-scene rule over a small set runs out).
+- State tracking: a field measuring time since an event says what it counts from when the story starts before that event.
+
+### Changed
+- APD and Scenario name a card's mechanisms in story words, not system words (ledger, transaction, meter, points); the runtime borrows their vocabulary. The priming test checks this and checks the Greeting against habits ED locks against.
+
 ## 2026121401
 
 ### Changed

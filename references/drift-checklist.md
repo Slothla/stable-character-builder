@@ -1,4 +1,4 @@
-# Module: Drift Checklist (shared v2026121301)
+# Module: Drift Checklist (shared v2026121601)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
@@ -10,6 +10,8 @@ Shared module. An identical copy ships in ACA and SCB; edit both together.
 - **Always followed by INSTEAD:** a ban without a replacement behavior is incomplete. Format: `NEVER <observable symptom>. INSTEAD <character-specific behavior>.` For high-risk items: `Wrong attractor -> why wrong -> correct alternative -> legal transition condition`.
 - **Placement:** next to the rule it protects, not in a long anti-drift wall.
 - **Do not prime:** do not quote the unwanted phrase or event verbatim again and again; name it once.
+- **Check the Greeting:** the Greeting's example outweighs an ED rule. A habit locked in ED but still demonstrated in the Greeting (the same body reaction, the same sentence shape) comes back. After compiling a lock, check the Greeting does not show the symptom; vary its examples rather than adding a stronger ban.
+- **Sets must outlast demand:** a rule that draws from a set every time and forbids repeats within a scene runs out when the set is smaller than what a scene needs, and the model then breaks the rule or stops writing that layer. With a small set, make drawing optional or forbid only back-to-back repeats.
 
 ## A. Assistant-drift locks (optional; each has its own admission condition)
 
