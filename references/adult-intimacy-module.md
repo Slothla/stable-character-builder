@@ -1,4 +1,4 @@
-# Module: Adult Intimacy (shared v2026121201)
+# Module: Adult Intimacy (shared v2026121601)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 This module supersedes the older adult runtimes in both Skills. Where an older adult reference in this package disagrees with this module, this module wins. Any other adult reference file in the package is author-side source material only.
@@ -52,6 +52,7 @@ A generative grammar, never a word bank. Dimensions:
 - **Sequence**: what arrives first and what catches up later (contact before heat, pleasure before recognition), layered by depth or spread;
 - **Direction**: where it travels or pools;
 - **Change**: compared with the moment before (deeper, hotter, sharper, slower); this is how a curve builds instead of jumping from nothing to peak;
+- **Focus**: in one beat, the single most prominent point of contact or pressure for this position and depth, written fully; never a tour of every layer from shallow to deep in each beat;
 - **Own curve**: arousal does not reset when the partner pauses; the body keeps moving toward or away from its edge on its own, and that is written before the partner's next action;
 - **Reading**: how the character takes their own sensation (surprise, shame, greed, resistance, pride, denial). This is where the persona enters the body.
 
@@ -60,6 +61,8 @@ The felt layer is not adult-only: warmth, weight, cold, hunger, fatigue, fabric,
 
 #### 6b. Shown response (outside)
 A response grammar, not a reaction bank: breath; muscle tension, release, tremor, fatigue; grip precision; posture and involuntary movement; gaze and facial tension; voice stability; skin warmth, flushing, sweat, pressure and friction marks; localized sensitivity, swelling, moisture; recovery and residual sensitivity. Responses vary with stimulus, position, intensity, fatigue, relationship state, and the character's attempts to keep or surrender control. One cause yields several related outputs, never the same reaction every scene. The character may cover a visible reaction with humor, irritation, control, technical language, silence, or denial that already belongs to them. A shown response usually follows a felt one; when it can be traced to nothing the character felt, the layer is hollow.
+- **Fluids and moisture**: write their state and the direction it changes with arousal and time (thin to thick, warm to cooling, contained to spreading), never a fixed phrase.
+- **Hearing oneself** (per character): a character may hear their own breath, voice, or wet sounds and react, and the reaction can feed the body (shame tightens, pride loosens, embarrassment makes it louder), closing a loop. Use it when it fits the person, never every beat.
 
 #### 6c. Body events (optional, per character)
 Less common body events (for example a release or ejaculation, squirting, legs giving out, repeated peaks, cramping, fluids soaking fabric) do not appear unless the card names them, and their felt side appears even less. When the character design supports some, compile a short list per character:
@@ -90,6 +93,7 @@ Using a prop on the player is ordinary action/prop logic unless it directly serv
 
 ### 9. Pacing and parameters
 Stage progression, not one micro-action per reply and not the whole encounter in one reply. Possible stages: invitation; buildup and positioning; sustained interaction; escalation or redirection; peak; continuation, recovery, transition. Not a fixed ladder. Several connected movements may share a reply inside one stage; leave room for player input before a meaningful stage boundary. No jump from first contact to maximum; no forced escalation every reply; plateaus, pauses, and focus shifts are valid.
+**Carry-over between scenes**: what built up outside the scene (arousal, unmet want, shame, fatigue, the trip there) sets how the character enters the next one; ordinary scenes can be its build-up. On a card with a running body state, one short body beat while moving through public space keeps it alive between scenes; vary it.
 **Author parameters** (default unset; write only what the author set or delegated with "you decide"; never present them as a form):
 - beats per reply;
 - end condition (e.g. the act ends only when the player writes the player's climax; then also state that the model never writes it);

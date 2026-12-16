@@ -141,7 +141,7 @@ Treat this as a **candidate coverage map, not a form and not a mandatory install
 
 ### 01 APD - Character Profile
 
-Write APD in behavior and in words the character would use, not in psychology terms (attachment style, defense mechanism, trauma response). The runtime reads APD every turn and borrows its vocabulary, so a clinical label in APD turns up in the character's inner voice.
+Write APD in behavior and in words the character would use, not in psychology terms (attachment style, defense mechanism, trauma response) or the card's own mechanism labels (ledger, transaction, meter, points). The runtime reads APD and Scenario every turn and borrows their vocabulary, so a clinical label or a system word turns up in the character's inner voice and the narration. Name a mechanism by what it feels like inside the story.
 
 1. **Character Kernel** - identity, role, stable values, central desire, ordinary competence.
 2. **True Motive & Self-Model** - what actually moves the character; how they explain themselves; do not invent a contradiction.
@@ -381,7 +381,7 @@ Identify every safety-like or consent-like statement in the finished card and as
 
 ### Priming test
 
-Check that the Greeting does not demonstrate a defect the runtime would copy (Section 9), and that examples inside a limit rule do not hand the model the very event they restrict (a rule capping disruptions should not offer one specific disruption as its showcase example). Also check the **distribution** of examples: if a behavior is meant to be conditional or low-frequency, the examples and Greeting must respect the same trigger and frequency rather than showcasing it so often that priming overrides the prose rule.
+Check that the Greeting does not demonstrate a defect the runtime would copy (Section 9), including a habit ED locks against (the same body reaction or sentence shape): the Greeting's example wins over the ED rule. Check that APD and Scenario name mechanisms in story words, not system words (Section 7, APD). Check that examples inside a limit rule do not hand the model the very event they restrict (a rule capping disruptions should not offer one specific disruption as its showcase example). Also check the **distribution** of examples: if a behavior is meant to be conditional or low-frequency, the examples and Greeting must respect the same trigger and frequency rather than showcasing it so often that priming overrides the prose rule.
 
 ### No-padding test
 
