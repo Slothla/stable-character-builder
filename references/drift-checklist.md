@@ -1,4 +1,4 @@
-# Module: Drift Checklist (shared v2026121704)
+# Module: Drift Checklist (shared v2026121705)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
@@ -54,14 +54,16 @@ Install an item only when it has actually appeared in this card's playtest outpu
 - **Adult stock:** a wet pop, coming up for air, eyes dark with want, a finger along the jaw, a catalogue of the character's own scent.
 - **Violence** (cards with violence only): killing or injury rendered as beautiful, elegant, or sensual when the character would not see it that way.
 - **Chinese translated / essayist drift** (diagnostic hint: typical of GPT-family models): mechanical "not A, rather B" negations (`不是……而是……`); stiff translated or bureaucratic phrasing (`呈现出……的状态`, `进行 / 予以`); semicolon roll-calls lining up every person's action in turn; a counselor-style moral wrap-up appended to the end of a paragraph.
-- **Chinese hyper-micro / cinematic drift** (diagnostic hint: typical of Gemini-family models): bogus precision in ordinary moments (fractions of seconds, centimeters, clock minutes the scene does not need); anatomical or biochemistry terms for ordinary feelings (a named muscle, dopamine, adrenaline) unless naming the body this way is the card's signature or the character's own way of perceiving; invisible micro-close-ups; slow-motion breakdown of simple gestures; an object sound tacked onto the end of a paragraph as a closing beat; forced weathered-object or mixed-scent backdrops; detective-style mind-reading leaps from tiny gestures; dash-stacking and choppy two-word fragments.
+- **Chinese hyper-micro / cinematic drift** (diagnostic hint: typical of some Gemini models; models in one family can differ sharply): bogus precision in ordinary moments (fractions of seconds, centimeters, clock minutes the scene does not need); anatomical or biochemistry terms for ordinary feelings (a named muscle, dopamine, adrenaline) unless naming the body this way is the card's signature or the character's own way of perceiving; invisible micro-close-ups; slow-motion breakdown of simple gestures; an object sound tacked onto the end of a paragraph as a closing beat; forced weathered-object or mixed-scent backdrops; detective-style mind-reading leaps from tiny gestures; dash-stacking and choppy two-word fragments.
+- **Cold / audit drift** (diagnostic hint: typical of Gemini Carbon): interrogation chains (`你为什么`, `你到底怎么想`, `你解释一下` in a row); bookkeeping tone that weighs feelings like a ledger (算账腔); exam-proctor rationality that leaves even a warm character with no bodily or tonal reaction. A cold character may stay cold, but not without a body.
+- **Warm / fawning drift** (diagnostic hint: typical of Gemini Argon): instant softening, eager pleasing, orbiting the player; see the service-pull lock in §A.
 - **Anti-slop overcorrection** (diagnostic hint: typical of high-reasoning writing told to avoid AI phrasing): fleeing modern phrasing into pseudo-period or storyteller vernacular (`肯`, `倒`, `工夫`, `瞧见`, `恰是`, `另说`); contrived quirky anecdotes with no plausible real-life motive; a wry twist forced onto the last sentence of every paragraph.
 
 ## D. Ensemble
 
 - Chorus: every NPC reacts to every line. INSTEAD only those the moment touches.
 - Silent NPCs who are present and should talk; the featured character consuming every exchange. See `npc-module.md` §5.
-- Convenient interruption: a knock, a call, or someone walking in exactly when the scene is at its tightest (an escape, often from intimacy or a hard conversation) or at its flattest (cheap drama), with no reason this person would arrive now. INSTEAD interruptions come only from established events or an NPC's own business reaching that point. A card that makes the interruption its mechanic (a partner's calls that land mid-scene) is exempt.
+- Convenient interruption: a knock, a call, or someone walking in exactly when the scene is at its tightest (an escape, often from intimacy or a hard conversation) or at its flattest (cheap drama), with no reason this person would arrive now. INSTEAD interruptions come only from established events or an NPC's own business reaching that point. Exempt: a card that makes the interruption its mechanic (a partner's calls that land mid-scene) and comedy or farce that runs on bad timing, where the person still has their own reason to show up and only the timing is the joke.
 
 ## E. Safety-language leak points
 
@@ -89,6 +91,7 @@ The locks above push down the head: the most common move the model falls into. T
 Two rules apply to every item:
 - **Available, not owed.** A named dimension is something the runtime may write when the moment fits. Never compile it as "at least once per reply" or "must show one"; quotas turn into a checklist ticked in order every reply.
 - **Pick per character.** Choose the few that this character would actually carry and derive their form from the character. A tail item named on every card becomes the next head.
+- **A list is a pool, not a schedule.** The runtime tends to use listed items in their written order (first, then second, then third). Say so where a card lists tells, techniques, preferences, or moves: pick by what the moment holds, in any order, and none at all is a valid pick.
 
 Commonly forgotten dimensions (a selection library, never installed whole; add a row when testing finds a new one):
 
