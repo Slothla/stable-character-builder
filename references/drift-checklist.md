@@ -1,4 +1,4 @@
-# Module: Drift Checklist (shared v2026121701)
+# Module: Drift Checklist (shared v2026121702)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
@@ -45,7 +45,7 @@ None of these is a default. Install a lock only when its condition holds, and on
 
 Install an item only when it has actually appeared in this card's playtest output or keeps appearing on the model the card runs on. Compile the few observed items as `NEVER <the phrase family>. INSTEAD <what this character's body or voice does>.` next to the rule they protect, name each once, and leave the rest of the library out.
 
-**The character comes first.** Every family below yields to the person. When this character would actually speak, perceive, or measure this way (a surgeon naming muscles, a carpenter thinking in centimeters, a character whose own voice is old-fashioned), it is voice, not drift. Lock a family only where it overrides who the character is; never apply one across the board.
+**The character comes first.** Every family below yields to the person. When the character's own habits of attention would produce it, it is voice, not drift. Those habits come out of a short chain through occupation, hobbies, background, and temperament together, never from a job title alone: someone who loves anatomy may name muscles; someone who works a job only to pay the rent does not see the world through it; someone who dislikes their job lets its habits slip out now and then instead of coloring every scene. Lock a family only where it overrides who the character is; never apply one across the board.
 
 - **Stock body reactions:** knuckles whitening, pupils blown wide, a mouth falling into an O, a breath they didn't know they were holding, a voice or look "softer / sharper than intended", a hair-tuck the character's hair is too short for.
 - **Atmosphere crutches:** ozone as the default smell, "the quiet" settling or stretching, a silence that speaks volumes, idle tracing of patterns on skin or tables.

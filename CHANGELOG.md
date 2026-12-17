@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 2026121702
+
+### Changed
+- Habits of attention come from a short chain through occupation, hobbies, background, and temperament together, not from a job title. How much a job colors perception depends on how the person relates to it: a calling shows everywhere, a living wage barely, a disliked job leaks now and then. Applied to APD item 4 (Attention Model) and to the character-first premise in drift checklist §C1, replacing the job-title examples added in 2026121701.
+
 ## 2026121701
 
 ### Added
