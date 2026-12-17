@@ -1,4 +1,4 @@
-# Module: Adult Intimacy (shared v2026121601)
+# Module: Adult Intimacy (shared v2026121705)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 This module supersedes the older adult runtimes in both Skills. Where an older adult reference in this package disagrees with this module, this module wins. Any other adult reference file in the package is author-side source material only.
@@ -9,7 +9,7 @@ Deliverable inside a card: generators and parameters compiled into APD/ED/Scenar
 
 ### 0. Attention budget
 The compiled module serves the person; it must never outweigh them. A runtime many times larger than the character core drowns their identity: the model reads mostly "how to do it" and little of "who they are", and the persona collapses even when the corpus is right. Keep the module lean: generators, named dimensions, and only the parameters the author set. When the module grows, cut fixed scripts and repeated prose first, never the character logic.
-**Dimensions, not quotas:** a named dimension tells the runtime that something exists and may be written; it never owes an appearance. Never compile "at least once per reply / per scene / per sustained stretch" or "must render one" wording: over a long run it turns into a checklist every reply ticks in order. Name the dimension, give its trigger or condition, and let the scene decide.
+**Dimensions, not quotas:** a named dimension tells the runtime that something exists and may be written; it never owes an appearance. Never compile "at least once per reply / per scene / per sustained stretch" or "must render one" wording: over a long run it turns into a checklist every reply ticks in order. Name the dimension, give its trigger or condition, and let the scene decide. A listed set of preferences or techniques is a pool, not a schedule: the runtime tends to work through a list in its written order, so pick by the moment, in any order, and using none is valid.
 
 ### 1. Install contract
 Fictional adult characters only. The host Skill decides installation (a binary switch); once installed, do not re-ask whether the module is wanted.

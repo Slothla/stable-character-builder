@@ -2,6 +2,17 @@
 
 # Changelog
 
+## 2026121705
+
+### Added
+- A list is a pool, not a schedule (drift checklist §H, adult module): the runtime tends to use listed tells, techniques, or preferences in written order; pick by the moment, in any order, and none is a valid pick.
+- State tracking: prose and state agree. A state block that records an event while the prose looks away is a broken turn.
+- Drift checklist §C1: cold / audit drift (interrogation chains, bookkeeping tone, no bodily reaction) and warm / fawning drift, as diagnostic hints.
+
+### Changed
+- Convenient interruption is also exempt for comedy or farce that runs on bad timing, where the person still has their own reason to show up.
+- §C1: the hyper-micro family's model hint is narrowed; models in one family can differ sharply.
+
 ## 2026121704
 
 ### Added
