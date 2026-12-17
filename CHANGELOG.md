@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 2026121704
+
+### Added
+- Drift checklist §D: convenient interruption. A knock, call, or walk-in exactly when a scene is tightest (an escape) or flattest (cheap drama), with no reason that person would arrive now. Interruptions come from established events or an NPC's own business; a card that makes the interruption its mechanic is exempt.
+
 ## 2026121703
 
 ### Changed
