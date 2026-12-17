@@ -2,6 +2,17 @@
 
 # Changelog
 
+## 2026121701
+
+### Added
+- Drift checklist §C1: **the character comes first**: every stock-phrase family yields to the person; when the character would actually speak, perceive, or measure that way, it is voice, not drift. Never apply a family across the board.
+- Drift checklist §C1: three Chinese families with diagnostic hints (not rules): translated / essayist drift, hyper-micro / cinematic drift (including bogus precision and body terms for ordinary feelings), and anti-slop overcorrection.
+- 06 Notes item 8: source and spoiler boundary for fanwork or adapted-canon cards.
+- True Motive: two genuine motives can stand side by side; neither has to be a cover for the other.
+
+### Changed
+- APD: explained in plain prose; motives and decision patterns stated directly; speaking style kept for dialogue and inner-voice samples; what happened kept apart from habits and possibilities; no staged anecdotes or punchline endings to prove a trait. Memory and behavior seeds the runtime draws on are material, not anecdotes.
+
 ## 2026121601
 
 ### Added
