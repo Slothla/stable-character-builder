@@ -1,4 +1,4 @@
-# Module: 06 Notes (shared v2026111702)
+# Module: 06 Notes (shared v2026121701)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 Purpose: an author-side record of the card's intent, decisions, and versions. It is delivered by default with every first delivery, alongside the five card files. **06 is never pasted into any card field** (APD, ED, Scenario, Intro, Greeting) and is not published with the card. It is the user's own record: pasted into a new builder conversation to continue work, or given to an auditor as the card's declared design.
@@ -29,6 +29,7 @@ Purpose: an author-side record of the card's intent, decisions, and versions. It
 5. **Names used:** every named NPC and place in this card. Used for name de-duplication across the user's cards (see `npc-module.md`).
 6. **Version log:** one line per change, technical fixes included: file, version, what changed, why. 07 and 08 carry no version line of their own when they cannot (07 is pure import code): their versions live here.
 7. **07 Setup** (only when the target platform is OurDream and 07 State is approved/delivered): Keep a readable **backup** with Import with, setup, full FIELD table including Name/Key/Type/Start, Tracking instructions, Reader can edit state, and the After import steps ending with save and first check (`od-state-adapter.md` §2.6). **The delivery chat must also state all actionable installation choices and manual clicks with real values**, so the user need not open 06 to finish setup. The 07 JSON, chat setup and 06 backup must agree. For platform-neutral SCB on a non-OD platform, record the confirmed platform-native adapter or Internal-only decision, but do not call it OD `07 Setup`.
+8. **Source & spoiler boundary** (only for fanwork or adapted-canon cards): briefly separate established source canon, original fill-ins, known source gaps, and the opening spoiler cutoff (later-canon facts kept out of starting knowledge). Keep source notes here; never cite chapters or external references inside the card prose.
 
 Record only what was said or done; add no story about how or when an item was accepted. When updating, copy parts 1-5 from the latest 06 and change them only for decisions made explicitly since then.
 

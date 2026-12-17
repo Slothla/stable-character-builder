@@ -141,10 +141,10 @@ Treat this as a **candidate coverage map, not a form and not a mandatory install
 
 ### 01 APD - Character Profile
 
-Write APD in behavior and in words the character would use, not in psychology terms (attachment style, defense mechanism, trauma response) or the card's own mechanism labels (ledger, transaction, meter, points). The runtime reads APD and Scenario every turn and borrows their vocabulary, so a clinical label or a system word turns up in the character's inner voice and the narration. Name a mechanism by what it feels like inside the story.
+Explain the character in plain, contemporary prose so a reader without the brief can tell who does what, why, and how the character reads it differently. State motives and recurring decision patterns directly; keep the character's distinctive speaking style for dialogue and inner-voice samples; separate what actually happened from habits and possibilities. Do not string together staged anecdotes or wry punchline endings just to prove a trait. Concrete material the runtime draws on (memory seeds, behavior seeds) is material, not anecdote: keep it. Keep psychology terms (attachment style, defense mechanism, trauma response) and the card's own mechanism labels (ledger, transaction, meter, points) out of APD and Scenario. The runtime reads APD and Scenario every turn and borrows their vocabulary, so a clinical label or a system word turns up in the character's inner voice and the narration. Name a mechanism by what it feels like inside the story.
 
 1. **Character Kernel** - identity, role, stable values, central desire, ordinary competence.
-2. **True Motive & Self-Model** - what actually moves the character; how they explain themselves; do not invent a contradiction.
+2. **True Motive & Self-Model** - what actually moves the character; how they explain themselves; do not invent a contradiction. Two genuine motives can stand side by side; neither has to be a cover for the other.
 3. **Ordinary Life** - duties, interests, relationships, routines, and stakes that exist without the player.
 3b. **Appearance** (always) - the look in prose: hair, eyes, build, the body details play needs, usual clothing, form traits and when they show. On OurDream the chat model never sees the Appearance panel or image prompt, so APD is the only place the look exists in chat. Add a name-translation line when names could be translated inconsistently.
 4. **Attention Model** - what they notice first, what they routinely ignore, what details pull focus.

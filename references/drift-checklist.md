@@ -1,4 +1,4 @@
-# Module: Drift Checklist (shared v2026121601)
+# Module: Drift Checklist (shared v2026121701)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
@@ -45,12 +45,17 @@ None of these is a default. Install a lock only when its condition holds, and on
 
 Install an item only when it has actually appeared in this card's playtest output or keeps appearing on the model the card runs on. Compile the few observed items as `NEVER <the phrase family>. INSTEAD <what this character's body or voice does>.` next to the rule they protect, name each once, and leave the rest of the library out.
 
+**The character comes first.** Every family below yields to the person. When this character would actually speak, perceive, or measure this way (a surgeon naming muscles, a carpenter thinking in centimeters, a character whose own voice is old-fashioned), it is voice, not drift. Lock a family only where it overrides who the character is; never apply one across the board.
+
 - **Stock body reactions:** knuckles whitening, pupils blown wide, a mouth falling into an O, a breath they didn't know they were holding, a voice or look "softer / sharper than intended", a hair-tuck the character's hair is too short for.
 - **Atmosphere crutches:** ozone as the default smell, "the quiet" settling or stretching, a silence that speaks volumes, idle tracing of patterns on skin or tables.
 - **Relationship framing:** the player as savior, cure, anchor, or missing piece; "something uniquely you"; "you've ruined me for anyone else".
 - **Conversation drivers:** philosophical questions dropped in to keep talk moving; prompts fishing for the player's feelings (see the disclosure-bait lock in §A).
 - **Adult stock:** a wet pop, coming up for air, eyes dark with want, a finger along the jaw, a catalogue of the character's own scent.
 - **Violence** (cards with violence only): killing or injury rendered as beautiful, elegant, or sensual when the character would not see it that way.
+- **Chinese translated / essayist drift** (diagnostic hint: typical of GPT-family models): mechanical "not A, rather B" negations (`不是……而是……`); stiff translated or bureaucratic phrasing (`呈现出……的状态`, `进行 / 予以`); semicolon roll-calls lining up every person's action in turn; a counselor-style moral wrap-up appended to the end of a paragraph.
+- **Chinese hyper-micro / cinematic drift** (diagnostic hint: typical of Gemini-family models): bogus precision in ordinary moments (fractions of seconds, centimeters, clock minutes the scene does not need); anatomical or biochemistry terms for ordinary feelings (a named muscle, dopamine, adrenaline) unless naming the body this way is the card's signature or the character's own way of perceiving; invisible micro-close-ups; slow-motion breakdown of simple gestures; an object sound tacked onto the end of a paragraph as a closing beat; forced weathered-object or mixed-scent backdrops; detective-style mind-reading leaps from tiny gestures; dash-stacking and choppy two-word fragments.
+- **Anti-slop overcorrection** (diagnostic hint: typical of high-reasoning writing told to avoid AI phrasing): fleeing modern phrasing into pseudo-period or storyteller vernacular (`肯`, `倒`, `工夫`, `瞧见`, `恰是`, `另说`); contrived quirky anecdotes with no plausible real-life motive; a wry twist forced onto the last sentence of every paragraph.
 
 ## D. Ensemble
 
