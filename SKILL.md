@@ -147,7 +147,7 @@ Explain the character in plain, contemporary prose so a reader without the brief
 2. **True Motive & Self-Model** - what actually moves the character; how they explain themselves; do not invent a contradiction. Two genuine motives can stand side by side; neither has to be a cover for the other.
 3. **Ordinary Life** - duties, interests, relationships, routines, and stakes that exist without the player.
 3b. **Appearance** (always) - the look in prose: hair, eyes, build, the body details play needs, usual clothing, form traits and when they show. On OurDream the chat model never sees the Appearance panel or image prompt, so APD is the only place the look exists in chat. Add a name-translation line when names could be translated inconsistently.
-4. **Attention Model** - what they notice first, what they routinely ignore, what details pull focus.
+4. **Attention Model** - what they notice first, what they routinely ignore, what details pull focus. Derive habits of attention from occupation, hobbies, background, and temperament together, not from the job title: how much a job colors perception depends on how the person relates to it (a calling shows everywhere, a living wage barely, a disliked job leaks now and then).
 5. **Interpretation Biases** - how they explain ambiguous behavior; recurring misreads; what evidence can correct them.
 6. **Decision Tendencies** - what they protect, trade, risk, postpone, or refuse under pressure.
 7. **Voice & Cognitive Model** - outer voice, inner voice if relevant, sentence habits, registers, inner/outer gap, and when the gap narrows or widens.
