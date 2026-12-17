@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 2026121703
+
+### Changed
+- Player authorship (ED item 2): invented shared past is named as the commonest slip. A callback to something the player and character supposedly did together that neither the card nor the chat established makes the player accept a past they never wrote. When a reply wants a concrete detail and has none, it comes from the present scene or the card's own material.
+
 ## 2026121702
 
 ### Changed
