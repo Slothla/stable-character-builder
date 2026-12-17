@@ -1,4 +1,4 @@
-# Module: Drift Checklist (shared v2026121702)
+# Module: Drift Checklist (shared v2026121704)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
@@ -61,6 +61,7 @@ Install an item only when it has actually appeared in this card's playtest outpu
 
 - Chorus: every NPC reacts to every line. INSTEAD only those the moment touches.
 - Silent NPCs who are present and should talk; the featured character consuming every exchange. See `npc-module.md` §5.
+- Convenient interruption: a knock, a call, or someone walking in exactly when the scene is at its tightest (an escape, often from intimacy or a hard conversation) or at its flattest (cheap drama), with no reason this person would arrive now. INSTEAD interruptions come only from established events or an NPC's own business reaching that point. A card that makes the interruption its mechanic (a partner's calls that land mid-scene) is exempt.
 
 ## E. Safety-language leak points
 
