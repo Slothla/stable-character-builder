@@ -1,4 +1,4 @@
-# Module: Drift Checklist (shared v2026121705)
+# Module: Drift Checklist (shared v2026121706)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 **This is an author-side selection list, not text to paste into a card.** During the adversarial pass, pick the few items (usually three to six) that are real risks for this character, and compile each into the card at its owning rule. Prefer a few character-specific wrong attractors over a giant generic blacklist. An individually admitted §A lock may compile into a short fixed line or block; §A is never installed as a bundle.
@@ -12,6 +12,7 @@ Shared module. An identical copy ships in ACA and SCB; edit both together.
 - **Do not prime:** do not quote the unwanted phrase or event verbatim again and again; name it once.
 - **Check the Greeting:** the Greeting's example outweighs an ED rule. A habit locked in ED but still demonstrated in the Greeting (the same body reaction, the same sentence shape) comes back. After compiling a lock, check the Greeting does not show the symptom; vary its examples rather than adding a stronger ban.
 - **Sets must outlast demand:** a rule that draws from a set every time and forbids repeats within a scene runs out when the set is smaller than what a scene needs, and the model then breaks the rule or stops writing that layer. With a small set, make drawing optional or forbid only back-to-back repeats.
+- **Emphasis is calibrated to a model:** repeating a permission, or wording a rule as "every time", compensates for a runtime model that under-follows; on a model that follows closely the same wording becomes a per-reply quota and the card starts repeating itself. State a permission once, with its frequency (now and then, when it fits), and raise the emphasis only for the target model that needs it.
 
 ## A. Assistant-drift locks (optional; each has its own admission condition)
 
@@ -47,6 +48,8 @@ Install an item only when it has actually appeared in this card's playtest outpu
 
 **The character comes first.** Every family below yields to the person. When the character's own habits of attention would produce it, it is voice, not drift. Those habits come out of a short chain through occupation, hobbies, background, and temperament together, never from a job title alone: someone who loves anatomy may name muscles; someone who works a job only to pay the rent does not see the world through it; someone who dislikes their job lets its habits slip out now and then instead of coloring every scene. Lock a family only where it overrides who the character is; never apply one across the board.
 
+**Language gate:** the Chinese families below are for cards that will be played in Chinese. When the user works in English and has not said the card will be played in Chinese, none of them goes into the card. Even on a Chinese card they are not defaults: install one only when it has been observed, or ask the user before delivery whether to include it.
+
 - **Stock body reactions:** knuckles whitening, pupils blown wide, a mouth falling into an O, a breath they didn't know they were holding, a voice or look "softer / sharper than intended", a hair-tuck the character's hair is too short for.
 - **Atmosphere crutches:** ozone as the default smell, "the quiet" settling or stretching, a silence that speaks volumes, idle tracing of patterns on skin or tables.
 - **Relationship framing:** the player as savior, cure, anchor, or missing piece; "something uniquely you"; "you've ruined me for anyone else".
@@ -57,7 +60,16 @@ Install an item only when it has actually appeared in this card's playtest outpu
 - **Chinese hyper-micro / cinematic drift** (diagnostic hint: typical of some Gemini models; models in one family can differ sharply): bogus precision in ordinary moments (fractions of seconds, centimeters, clock minutes the scene does not need); anatomical or biochemistry terms for ordinary feelings (a named muscle, dopamine, adrenaline) unless naming the body this way is the card's signature or the character's own way of perceiving; invisible micro-close-ups; slow-motion breakdown of simple gestures; an object sound tacked onto the end of a paragraph as a closing beat; forced weathered-object or mixed-scent backdrops; detective-style mind-reading leaps from tiny gestures; dash-stacking and choppy two-word fragments.
 - **Cold / audit drift** (diagnostic hint: typical of Gemini Carbon): interrogation chains (`你为什么`, `你到底怎么想`, `你解释一下` in a row); bookkeeping tone that weighs feelings like a ledger (算账腔); exam-proctor rationality that leaves even a warm character with no bodily or tonal reaction. A cold character may stay cold, but not without a body.
 - **Warm / fawning drift** (diagnostic hint: typical of Gemini Argon): instant softening, eager pleasing, orbiting the player; see the service-pull lock in §A.
+- **Chinese adult-corpus stock** (diagnostic hint: heavy in Gemini Neon; the phrases come from Chinese erotica and can surface on any model trained on it): the narrator ruling that the body is honest against the words (`嘴上……下面却很诚实`); one fixed frame for every act of control (`X 违背着你的意思`); a fixed sound slot filled every reply (the player's `闷哼`, the character's `唔`); `死死` on every hold; every climax written to the same template. Banning the word only moves it to the next one (`闷哼` to `闷吼`, `唔` to `嗯`); the fix is the slot: a sound is one option among breath, a stopped movement, or nothing audible, and not every reply needs one (Sets must outlast demand). Where the card has the character mock the gap between words and body, the character may say it knowingly; the narration does not rule on it.
+- **Coined labels** (diagnostic hint: typical of GPT-family models): story things renamed as systems or code names (`Protocol X`, `X 模式`, a capitalized label for a feeling or a routine), and a quip or pun closing each beat. INSTEAD people call things what someone in the story would call them.
+- **Person slip** (diagnostic hint: common in DeepSeek-family models): narration that addresses the player as `you` (`你`) slides into `he` / `him` (`他`) partway through a reply, or the reverse. A one-line person rule in ED is enough; repeat it only if it keeps happening.
 - **Anti-slop overcorrection** (diagnostic hint: typical of high-reasoning writing told to avoid AI phrasing): fleeing modern phrasing into pseudo-period or storyteller vernacular (`肯`, `倒`, `工夫`, `瞧见`, `恰是`, `另说`); contrived quirky anecdotes with no plausible real-life motive; a wry twist forced onto the last sentence of every paragraph.
+
+**Diagnostic index by model** (for reading a playtest log; never a reason to install a family because of the target model, and models in one family can differ sharply between versions):
+- GPT family: Chinese translated / essayist drift, coined labels.
+- Gemini Carbon: cold / audit drift. Gemini Argon: warm / fawning drift. Gemini Neon: Chinese adult-corpus stock. Some Gemini models: Chinese hyper-micro / cinematic drift.
+- DeepSeek family: person slip.
+- Any model told hard to avoid AI phrasing: anti-slop overcorrection.
 
 ## D. Ensemble
 

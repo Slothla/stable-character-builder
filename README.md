@@ -318,6 +318,10 @@ Installed only when they pass the Module Admission Test:
 
 The Skill stays platform-neutral, with one optional platform layer for **OurDream (OD)**: field caps, what the chat model actually receives (the Appearance panel never reaches it, so the look must be written in prose), group-chat loading, and a full adapter for OD's State Trackers panel, including the platform's state-injection format and verified group-chat behavior. Group-chat findings are OD-specific and are not applied to other platforms without testing.
 
+## Platform Adaptation: SillyTavern (Character Card V2)
+
+A second, lighter layer exports the same card as a Character Card V2 JSON for SillyTavern and compatible frontends: the persona goes to `description`, the runtime rules to `system_prompt`, the scenario to `scenario`, the greeting to `first_mes`, and the intro to `creator_notes`. SillyTavern has no built-in external tracker, so state stays internal, carried in a folded `<details>` block. `scripts/build_st_v2.py` assembles and checks the JSON. Import and play a few turns before calling a converted card tested.
+
 ## Output Format
 
 The default complete delivery is a five-file English set:
@@ -363,7 +367,9 @@ stable-character-builder/
 ├── assets/
 │   └── icon.svg
 ├── scripts/
+│   ├── build_st_v2.py
 │   ├── check_tracker_07.py
+│   ├── test_build_st_v2.py
 │   └── test_check_tracker_07.py
 └── references/
     ├── adult-intimacy-module.md
@@ -383,6 +389,7 @@ stable-character-builder/
     ├── progression-pacing.md
     ├── secrets-and-reveals.md
     ├── stability-debugging.md
+    ├── st-v2-adapter.md
     ├── state-tracking.md
     └── user-guide.md
 ```

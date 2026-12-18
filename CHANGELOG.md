@@ -2,6 +2,18 @@
 
 # Changelog
 
+## 2026121706
+
+### Added
+- SillyTavern / Character Card V2 output (`references/st-v2-adapter.md`): field mapping (APD to `description`, ED to `system_prompt` after `{{original}}`, Scenario to `scenario`, Greeting to `first_mes`, Intro to `creator_notes`), Internal state carried in a folded `<details data-sloth-state="1">` block, no external tracker, a fallback when a preset bypasses the card prompt, and a test checklist.
+- `scripts/build_st_v2.py` and its tests: assemble and lint the V2 JSON from the plain-text files.
+- Rule density note on delivery (SKILL, output modes, 06 Notes): say which kind of runtime model the card was written for and which way to adjust on a stronger or weaker one; library items stay out unless they earn their place.
+- Drift checklist: "Emphasis is calibrated to a model" (repeated permissions and "every time" wording become quotas on models that follow closely).
+- Drift checklist §C1: Chinese adult-corpus stock, coined labels, person slip, and a diagnostic index by model.
+
+### Changed
+- §C1 language gate: Chinese families go into a card only when it will be played in Chinese, and then only when observed or when the user agrees before delivery.
+
 ## 2026121705
 
 ### Added

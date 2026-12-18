@@ -302,6 +302,10 @@ Greeting 执行准确的开场状态，给出角色的判断、行动或台词�
 
 Skill 保持平台中立，另带一个可选的 **OurDream（OD）** 平台层：字段上限；对话模型实际收到哪些内容（外观面板不会送到对话模型，所以外貌必须用文字写进卡里）；群聊加载规则；以及 OD State Trackers 面板的完整适配，包括平台的状态注入格式和已验证的群聊行为。群聊结论只针对 OD，没在别的平台测过不会照搬。
 
+## 平台适配：酒馆（Character Card V2）
+
+另有一层较轻的适配，把同一张卡导出成 Character Card V2 JSON，供酒馆（SillyTavern）和兼容前端导入：人设进 `description`，运行规则进 `system_prompt`，场景进 `scenario`，开场白进 `first_mes`，简介进 `creator_notes`。酒馆没有内置的外部 Tracker，所以状态只走内部，用折叠的 `<details>` 块承载。`scripts/build_st_v2.py` 负责拼装和检查 JSON。转出来的卡要导入酒馆实际跑几轮，才算测过。
+
 ## 输出格式
 
 默认完整输出为五个英文文本文件：
@@ -334,7 +338,9 @@ stable-character-builder/
 ├── assets/
 │   └── icon.svg
 ├── scripts/
+│   ├── build_st_v2.py
 │   ├── check_tracker_07.py
+│   ├── test_build_st_v2.py
 │   └── test_check_tracker_07.py
 └── references/
     ├── adult-intimacy-module.md
@@ -354,6 +360,7 @@ stable-character-builder/
     ├── progression-pacing.md
     ├── secrets-and-reveals.md
     ├── stability-debugging.md
+    ├── st-v2-adapter.md
     ├── state-tracking.md
     └── user-guide.md
 ```

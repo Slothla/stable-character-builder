@@ -114,6 +114,11 @@ Start from the card, fields, version, or import format the user supplied. Place 
 - Runtime rules must go into a field that is actually injected; do not hide critical behavior only in an author note that the model never sees.
 - Intro may become the platform's public blurb. If there is no public-blurb field, omit or merge it as requested.
 - Follow a user-provided sample or verified official format for importable files. Do not claim import compatibility when the version or schema was not verified.
+- SillyTavern / Character Card V2: use `st-v2-adapter.md` and its builder script.
+
+## Rule density and the runtime model
+
+The same card text runs at different strength on different models. Repetition, "every time" wording, and examples compensate for a model that under-follows; a model that follows closely turns them into quotas and stock phrases. Write for the target platform's usual models, say so in one delivery line, and note in 06 which way to adjust for a stronger or weaker model (fewer or more repetitions and bans). Never fill the card with library items "just in case".
 
 ## Language override and partial edits
 

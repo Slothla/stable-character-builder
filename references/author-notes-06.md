@@ -1,4 +1,4 @@
-# Module: 06 Notes (shared v2026121701)
+# Module: 06 Notes (shared v2026121706)
 
 Shared module. An identical copy ships in ACA and SCB; edit both together.
 Purpose: an author-side record of the card's intent, decisions, and versions. It is delivered by default with every first delivery, alongside the five card files. **06 is never pasted into any card field** (APD, ED, Scenario, Intro, Greeting) and is not published with the card. It is the user's own record: pasted into a new builder conversation to continue work, or given to an auditor as the card's declared design.
@@ -23,7 +23,7 @@ Purpose: an author-side record of the card's intent, decisions, and versions. It
    - `[You decided]`: the user stated it.
    - `[Left to me]`: the user delegated and the builder chose.
    - `[My assumption]`: the builder filled it in (any story canon the user did not give: a date, event, purchase, prior history, relationship fact, appearance detail, NPC name, or format choice) and the user has not confirmed or changed it.
-   Items keep their tag until the user explicitly confirms or changes them; the builder does not ask about them one by one. The list always states the tracker decision (fields installed and each field's backend, or none and why), which optional modules are installed, and any length-ceiling exception with its reason.
+   Items keep their tag until the user explicitly confirms or changes them; the builder does not ask about them one by one. The list always states the tracker decision (fields installed and each field's backend, or none and why), which optional modules are installed, the target platform and the kind of runtime model the rule density was written for (with which way to adjust for a stronger or weaker model), and any length-ceiling exception with its reason.
 3. **Ruled out:** what the user ruled out about the character or story. Structural conventions do not go here.
 4. **Open:** open items.
 5. **Names used:** every named NPC and place in this card. Used for name de-duplication across the user's cards (see `npc-module.md`).
